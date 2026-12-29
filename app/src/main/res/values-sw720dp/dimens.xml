@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================================================================ -->
+    <!-- 大屏兜底尺寸 (smallestWidth >= 720dp)                             -->
+    <!-- 兼容未上报 uimode=television 的国产 TV ROM（如部分海信 VIDAA 版本）-->
+    <!-- 取值与 values-television 完全一致，避免限定符切换时尺寸跳变        -->
+    <!-- ================================================================ -->
+
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">20dp</dimen>
+    <dimen name="spacing_xl">28dp</dimen>
+    <dimen name="spacing_xxl">40dp</dimen>
+    <dimen name="spacing_xxxl">56dp</dimen>
+    <dimen name="spacing_huge">80dp</dimen>
+
+    <dimen name="spacing_page_horizontal">@dimen/tv_overscan_horizontal</dimen>
+    <dimen name="spacing_page_top">@dimen/tv_overscan_vertical</dimen>
+    <dimen name="spacing_card_padding">@dimen/spacing_xl</dimen>
+    <dimen name="spacing_card_gap">@dimen/spacing_lg</dimen>
+
+    <dimen name="text_size_caption">16sp</dimen>
+    <dimen name="text_size_tag">12sp</dimen>
+    <dimen name="text_size_hint_skip">14sp</dimen>
+    <dimen name="text_size_body_sm">18sp</dimen>
+    <dimen name="text_size_body">20sp</dimen>
+    <dimen name="text_size_title_card">22sp</dimen>
+    <dimen name="text_size_title">26sp</dimen>
+    <dimen name="text_size_headline">34sp</dimen>
+    <dimen name="text_size_display">48sp</dimen>
+    <dimen name="text_size_emoji">72sp</dimen>
+
+    <!-- 学科网格专用字号（电视档：观看距离 2~3m，比平板再大一档） -->
+    <dimen name="text_size_letter_glyph">22sp</dimen>
+    <dimen name="text_size_pron">13sp</dimen>
+    <dimen name="text_size_pinyin_glyph">26sp</dimen>
+    <dimen name="text_size_pinyin_chip">26sp</dimen>
+    <dimen name="text_size_word_en">20sp</dimen>
+    <dimen name="text_size_word_zh">16sp</dimen>
+
+    <!-- 字母乐园格子高度：字母 + 音标两行 + 焦点描边余量，字号分档后同步放大 -->
+    <dimen name="text_size_pinyin_tone_glyph">32sp</dimen>
+    <dimen name="letter_cell_min_height">72dp</dimen>
+
+    <dimen name="radius_small">12dp</dimen>
+    <dimen name="radius_medium">18dp</dimen>
+    <dimen name="radius_large">24dp</dimen>
+    <dimen name="radius_xlarge">32dp</dimen>
+
+    <dimen name="stroke_thin">1dp</dimen>
+    <dimen name="stroke_normal">2dp</dimen>
+
+    <dimen name="tv_overscan_horizontal">48dp</dimen>
+    <dimen name="tv_overscan_vertical">27dp</dimen>
+    <dimen name="tv_focus_stroke">3dp</dimen>
+    <dimen name="tv_focus_padding">12dp</dimen>
+    <dimen name="tv_card_min_width">320dp</dimen>
+    <dimen name="tv_button_min_height">64dp</dimen>
+    <dimen name="tv_poster_width">320dp</dimen>
+    <dimen name="tv_poster_height">180dp</dimen>
+
+    <!-- 儿童入口卡彩色徽章：圆形底 + 大号 emoji（与 values-television 一致） -->
+    <dimen name="kid_badge_size">88dp</dimen>
+    <dimen name="kid_badge_emoji">40sp</dimen>
+
+    <!-- 识字域专用字号（= 原 TV 写死值，保持视觉不变） -->
+    <dimen name="lit_tab_text">20sp</dimen>
+    <dimen name="lit_char_text">26sp</dimen>
+    <dimen name="lit_char_big_text">28sp</dimen>
+    <dimen name="lit_petal_text">32sp</dimen>
+    <dimen name="lit_option_text">30sp</dimen>
+    <dimen name="lit_action_text">22sp</dimen>
+    <dimen name="lit_speak_text">18sp</dimen>
+    <dimen name="lit_evo_now_text">56sp</dimen>
+    <dimen name="lit_dialog_zi_text">72sp</dimen>
+
+</resources>

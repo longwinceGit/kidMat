@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  自定义控件属性。
+  EntryCardView：首页与四个学科首页共用的入口卡（徽章 + 标题 + 描述），
+  原来这套结构在 5 个布局里各抄了一遍（共 20 张卡），加一科就要再抄一次。
+-->
+<resources>
+
+    <declare-styleable name="EntryCardView">
+        <!-- 徽章里的大 emoji，如 🧮 -->
+        <attr name="entryEmoji" format="string" />
+        <!-- 徽章底色，取 drawable/badge_*.xml -->
+        <attr name="entryBadge" format="reference" />
+        <!-- 标题文字 -->
+        <attr name="entryTitle" format="string" />
+        <!-- 标题强调色，取 color/kid_* -->
+        <attr name="entryTitleColor" format="color|reference" />
+        <!-- 描述文字 -->
+        <attr name="entryDesc" format="string" />
+        <!--
+          紧凑版：内边距 12dp 而非 16dp、描述行距 2dp 而非 4dp。
+          识字首页四卡用 weight 均分高度、垂直空间已被今日任务条挤掉，必须紧凑。
+        -->
+        <attr name="entryDense" format="boolean" />
+    </declare-styleable>
+
+</resources>

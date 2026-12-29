@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  学习报告数据表卡片：主题表面色圆角 + 淡描边。
+  底色必须走 ?attr/colorSurface 而不是硬编码 #FFFFFF：
+  暗色主题下 on_surface 是浅色文字，白底会把整张表洗成「白底浅灰字」，等于看不见。
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="?attr/colorSurface" />
+    <stroke
+        android:width="@dimen/stroke_normal"
+        android:color="@color/outline_variant" />
+    <corners android:radius="@dimen/radius_large" />
+</shape>

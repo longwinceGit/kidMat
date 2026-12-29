@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 田字格：给大字一个参照框。像「一」这种单笔画的字，没有框几乎看不出是个字。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="116dp"
+    android:height="116dp"
+    android:viewportWidth="116"
+    android:viewportHeight="116">
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M6,6 L110,6 L110,110 L6,110 Z"
+        android:strokeColor="#8FC9B6"
+        android:strokeWidth="2" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M58,8 L58,108"
+        android:strokeColor="#C9E4DA"
+        android:strokeWidth="1.4" />
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M8,58 L108,58"
+        android:strokeColor="#C9E4DA"
+        android:strokeWidth="1.4" />
+</vector>

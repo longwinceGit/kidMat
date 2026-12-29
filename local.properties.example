@@ -1,0 +1,27 @@
+# ============================================================
+# 本地配置模板（请复制为 local.properties 后填写，勿提交本文件到仓库）
+#
+#   复制：cp local.properties.example local.properties
+#   local.properties 已被 .gitignore 忽略，切勿将真实密钥写入版本控制。
+# ============================================================
+
+# Android SDK 路径（Windows 示例，注意反斜杠需转义）
+sdk.dir=F\:\\Android\\Sdk
+
+# ------------------------------------------------------------
+# 百度在线 TTS 密钥（可选）
+# 到 https://ai.baidu.com/tech/speech/tts 开通语音合成服务后获取。
+# 未配置或保留占位值时，应用运行期自动降级为系统本地 TTS，不影响编译。
+# ------------------------------------------------------------
+baidu.tts.apiKey=PLACEHOLDER_API_KEY
+baidu.tts.secretKey=PLACEHOLDER_SECRET_KEY
+
+# ------------------------------------------------------------
+# Release 签名（可选，仅在打 release 包时需要）
+# 四项齐全时才启用签名，缺失则跳过签名、不阻断构建。
+# keystore 文件请放入 keystore/ 目录（已 gitignore）。
+# ------------------------------------------------------------
+kidsmat.storeFile=keystore/your-release.keystore
+kidsmat.storePassword=your-store-password
+kidsmat.keyAlias=your-key-alias
+kidsmat.keyPassword=your-key-password

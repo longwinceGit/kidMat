@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  生活数学：3 个场景入口（超市购物 / 分享时刻 / 楼层电梯）。
+  每个场景 5 题，由 SceneGenerator 模板化动态生成。
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_kid_page"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/tv_overscan_horizontal"
+    android:paddingTop="@dimen/tv_overscan_vertical"
+    android:paddingEnd="@dimen/tv_overscan_horizontal"
+    android:paddingBottom="@dimen/tv_overscan_vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/scenes_title"
+        android:textAppearance="@style/TextAppearance.KidsMat.SectionTitle" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:text="@string/scenes_subtitle"
+        android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_huge"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/scene_market"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_xl"
+            android:layout_weight="1"
+            android:background="@drawable/tv_focus_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:stateListAnimator="@animator/tv_focus_scale">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/scene_market"
+                android:textAppearance="@style/TextAppearance.KidsMat.CardTitle" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:text="@string/scene_market_desc"
+                android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/scene_share"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_xl"
+            android:layout_weight="1"
+            android:background="@drawable/tv_focus_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:stateListAnimator="@animator/tv_focus_scale">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/scene_share"
+                android:textAppearance="@style/TextAppearance.KidsMat.CardTitle" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:text="@string/scene_share_desc"
+                android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/scene_building"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_xl"
+            android:layout_weight="1"
+            android:background="@drawable/tv_focus_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:stateListAnimator="@animator/tv_focus_scale">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/scene_building"
+                android:textAppearance="@style/TextAppearance.KidsMat.CardTitle" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm"
+                android:text="@string/scene_building_desc"
+                android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,57 @@
+# Gradle files
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+
+# Local configuration file (SDK path)
+local.properties
+
+# Built application files
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle wrapper jar (keep the wrapper properties)
+!gradle/wrapper/gradle-wrapper.jar
+
+# Log Files
+*.log
+
+# Android
+/captures
+
+# Keystore files
+*.jks
+*.keystore
+
+# Code graph / analysis tools
+.codegraph/
+.codebuddy/
+.omo/
+verify_tmp/
+.workbuddy/
+海信测试截图/
+.ygsoftworkbuddy/
+# release 签名密钥（绝不入库）
+keystore/
+
+# Release 打包产物（本地出包目录，不入库）
+app/release/
+shots/
+
+# 构建产物 APK（不入库）
+dist/
+*.apk

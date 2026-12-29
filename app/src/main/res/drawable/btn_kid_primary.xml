@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 主行动按钮：默认橙底填充，聚焦淡橙底+粗橙描边，按下深橙 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kid_orange" />
+            <stroke android:width="@dimen/tv_focus_stroke" android:color="@color/on_primary" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kid_orange_container" />
+            <stroke android:width="@dimen/tv_focus_stroke" android:color="@color/kid_orange" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kid_orange" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+</selector>

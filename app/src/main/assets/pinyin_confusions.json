@@ -1,0 +1,182 @@
+[
+  {
+    "a": "b",
+    "b": "p",
+    "kind": "aspirate",
+    "tip": "b 不送气，p 送气，手心放纸片看谁吹动"
+  },
+  {
+    "a": "d",
+    "b": "t",
+    "kind": "aspirate",
+    "tip": "d 不送气，t 送气"
+  },
+  {
+    "a": "g",
+    "b": "k",
+    "kind": "aspirate",
+    "tip": "g 不送气，k 送气"
+  },
+  {
+    "a": "j",
+    "b": "q",
+    "kind": "aspirate",
+    "tip": "j 不送气，q 送气"
+  },
+  {
+    "a": "z",
+    "b": "c",
+    "kind": "aspirate",
+    "tip": "z 不送气，c 送气"
+  },
+  {
+    "a": "zh",
+    "b": "ch",
+    "kind": "aspirate",
+    "tip": "zh 不送气，ch 送气"
+  },
+  {
+    "a": "z",
+    "b": "zh",
+    "kind": "flat_curl",
+    "tip": "z 平舌，zh 翘舌"
+  },
+  {
+    "a": "c",
+    "b": "ch",
+    "kind": "flat_curl",
+    "tip": "c 平舌，ch 翘舌"
+  },
+  {
+    "a": "s",
+    "b": "sh",
+    "kind": "flat_curl",
+    "tip": "s 平舌，sh 翘舌"
+  },
+  {
+    "a": "n",
+    "b": "l",
+    "kind": "nasal",
+    "tip": "n 从鼻子出气，l 从舌头两边出气"
+  },
+  {
+    "a": "m",
+    "b": "n",
+    "kind": "nasal",
+    "tip": "m 双唇紧闭，n 舌尖抵牙床"
+  },
+  {
+    "a": "h",
+    "b": "n",
+    "kind": "nasal",
+    "tip": "h 从喉咙出气，n 从鼻子出气"
+  },
+  {
+    "a": "an",
+    "b": "ang",
+    "kind": "nasal",
+    "tip": "an 前鼻音，ang 后鼻音"
+  },
+  {
+    "a": "en",
+    "b": "eng",
+    "kind": "nasal",
+    "tip": "en 前鼻音，eng 后鼻音"
+  },
+  {
+    "a": "in",
+    "b": "ing",
+    "kind": "nasal",
+    "tip": "in 前鼻音，ing 后鼻音"
+  },
+  {
+    "a": "un",
+    "b": "ün",
+    "kind": "nasal",
+    "tip": "un 嘴唇不扁，ün 嘴唇扁"
+  },
+  {
+    "a": "ong",
+    "b": "eng",
+    "kind": "nasal",
+    "tip": "ong 嘴巴圆，eng 嘴巴扁"
+  },
+  {
+    "a": "b",
+    "b": "d",
+    "kind": "shape",
+    "tip": "b 的圈在右下，d 的圈在左下"
+  },
+  {
+    "a": "p",
+    "b": "q",
+    "kind": "shape",
+    "tip": "p 的圈在右上，q 的圈在左上"
+  },
+  {
+    "a": "b",
+    "b": "p",
+    "kind": "shape",
+    "tip": "b 的半圆在下面，p 的半圆在上面"
+  },
+  {
+    "a": "u",
+    "b": "ü",
+    "kind": "shape",
+    "tip": "ü 上面有两个点"
+  },
+  {
+    "a": "f",
+    "b": "t",
+    "kind": "shape",
+    "tip": "f 上面有一横，t 是一竖一横"
+  },
+  {
+    "a": "ie",
+    "b": "üe",
+    "kind": "shape",
+    "tip": "ie 从 i 开始，üe 从 ü 开始"
+  },
+  {
+    "a": "ui",
+    "b": "iu",
+    "kind": "shape",
+    "tip": "ui 是 u 在前，iu 是 i 在前"
+  },
+  {
+    "a": "ao",
+    "b": "ou",
+    "kind": "shape",
+    "tip": "ao 从 a 开始，ou 从 o 开始"
+  },
+  {
+    "a": "ai",
+    "b": "ei",
+    "kind": "shape",
+    "tip": "ai 从 a 开始，ei 从 e 开始"
+  },
+  {
+    "a": "ei",
+    "b": "er",
+    "kind": "shape",
+    "tip": "ei 是复韵母，er 是卷舌音"
+  },
+  {
+    "a": "ian",
+    "b": "iang",
+    "kind": "shape",
+    "tip": "ian 前鼻音，iang 后鼻音"
+  },
+  {
+    "a": "uan",
+    "b": "uang",
+    "kind": "shape",
+    "tip": "uan 前鼻音，uang 后鼻音"
+  },
+  {
+    "a": "zhi",
+    "b": "chi",
+    "kind": "shape",
+    "tip": "zhi 平舌，chi 翘舌送气"
+  }
+]

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  EntryCardView 的内容（merge 到自定义控件自身，不额外套一层 ViewGroup）。
+  结构与抽取前的入口卡完全一致：左侧圆形徽章 + 右侧「标题 / 描述」两行。
+  颜色与文字全部由 attrs 或 setter 注入，这里只给可用的默认值。
+-->
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 圆形徽章：底色由 entryBadge 注入 -->
+    <LinearLayout
+        android:id="@+id/entry_badge"
+        android:layout_width="@dimen/kid_badge_size"
+        android:layout_height="@dimen/kid_badge_size"
+        android:background="@drawable/badge_blue"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/entry_emoji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="@dimen/kid_badge_emoji" />
+    </LinearLayout>
+
+    <!-- 文字区：标题强调色 + 描述次要色 -->
+    <LinearLayout
+        android:id="@+id/entry_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/spacing_xl"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/entry_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.KidsMat.CardTitle" />
+
+        <TextView
+            android:id="@+id/entry_desc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+    </LinearLayout>
+
+</merge>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 识字域分组卡片背景：淡蓝白底 + 圆角 + 淡主色描边，用于主题导图分支分组 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#F7FAFF" />
+    <stroke android:width="@dimen/stroke_normal" android:color="@color/primary_container" />
+    <corners android:radius="@dimen/radius_large" />
+</shape>

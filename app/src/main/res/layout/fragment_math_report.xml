@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  学习报告（P5 改版）：四学科 tab + 单学科题型表。
+  <p>
+  改版原因：四学科 40 个题型排在一张表里，电视端 3 列要 14 行，
+  一屏放不下、滚动又看不见表头；拆成 tab 后每屏最多 19 个题型（数学）7 行，
+  单学科的「共几题、正确率多少」也有了地方放。
+  <p>
+  格子内容运行时构建（MathReportFragment 动态 addView）。
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_kid_page"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/tv_overscan_horizontal"
+    android:paddingTop="@dimen/tv_overscan_vertical"
+    android:paddingEnd="@dimen/tv_overscan_horizontal"
+    android:paddingBottom="@dimen/tv_overscan_vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/report_title"
+        android:textColor="@color/kid_teal"
+        android:textAppearance="@style/TextAppearance.KidsMat.Headline" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xs"
+        android:text="@string/report_subtitle"
+        android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+
+    <!-- 学科 tab 行：左侧四个 tab，右侧当前学科的汇总 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tab_math"
+            style="@style/Widget.KidsMat.SubjectTab"
+            android:layout_marginEnd="@dimen/spacing_lg"
+            android:nextFocusDown="@id/report_scroll"
+            android:nextFocusRight="@id/tab_lit"
+            android:text="@string/report_tab_math" />
+
+        <TextView
+            android:id="@+id/tab_lit"
+            style="@style/Widget.KidsMat.SubjectTab"
+            android:layout_marginEnd="@dimen/spacing_lg"
+            android:nextFocusDown="@id/report_scroll"
+            android:nextFocusLeft="@id/tab_math"
+            android:nextFocusRight="@id/tab_pinyin"
+            android:text="@string/report_tab_lit" />
+
+        <TextView
+            android:id="@+id/tab_pinyin"
+            style="@style/Widget.KidsMat.SubjectTab"
+            android:layout_marginEnd="@dimen/spacing_lg"
+            android:nextFocusDown="@id/report_scroll"
+            android:nextFocusLeft="@id/tab_lit"
+            android:nextFocusRight="@id/tab_english"
+            android:text="@string/report_tab_pinyin" />
+
+        <TextView
+            android:id="@+id/tab_english"
+            style="@style/Widget.KidsMat.SubjectTab"
+            android:nextFocusDown="@id/report_scroll"
+            android:nextFocusLeft="@id/tab_pinyin"
+            android:text="@string/report_tab_english" />
+
+        <TextView
+            android:id="@+id/tv_subject_summary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_xl"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+    </LinearLayout>
+
+    <!--
+      单学科题型表。ScrollView 本身可聚焦：数学 19 个题型在电视端 3 列要 7 行，
+      1080p 的 357dp 可视高度放不下，必须能滚；表格内部是纯文本没有可聚焦控件，
+      只有让容器自己拿到焦点，方向键才能把内容滚起来。
+      <p>
+      不写 nextFocusUp：四个 tab 都会往下走到这里，硬编码指回 tab_math 会让
+      「从英语 tab 下去、按上跳回数学 tab」。交给系统默认焦点搜索（按几何位置就近），
+      从哪个 tab 下来的就回哪个。
+    -->
+    <ScrollView
+        android:id="@+id/report_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:layout_weight="1"
+        android:nextFocusDown="@id/btn_weak_practice">
+
+        <LinearLayout
+            android:id="@+id/report_rows"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_report_card"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_md" />
+    </ScrollView>
+
+    <!-- 操作按钮：居中放大药丸形，主次分明 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btn_weak_practice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/spacing_lg"
+            android:background="@drawable/btn_kid_primary"
+            android:clickable="true"
+            android:focusable="true"
+            android:nextFocusRight="@id/btn_apply_weight"
+            android:nextFocusUp="@id/report_scroll"
+            android:paddingStart="@dimen/spacing_xxl"
+            android:paddingTop="@dimen/spacing_md"
+            android:paddingEnd="@dimen/spacing_xxl"
+            android:paddingBottom="@dimen/spacing_md"
+            android:stateListAnimator="@animator/tv_focus_scale"
+            android:text="@string/report_weak_practice"
+            android:textColor="@color/btn_kid_primary_text"
+            android:textSize="@dimen/text_size_body" />
+
+        <TextView
+            android:id="@+id/btn_apply_weight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/btn_kid_secondary"
+            android:clickable="true"
+            android:focusable="true"
+            android:nextFocusLeft="@id/btn_weak_practice"
+            android:nextFocusUp="@id/report_scroll"
+            android:paddingStart="@dimen/spacing_xxl"
+            android:paddingTop="@dimen/spacing_md"
+            android:paddingEnd="@dimen/spacing_xxl"
+            android:paddingBottom="@dimen/spacing_md"
+            android:stateListAnimator="@animator/tv_focus_scale"
+            android:text="@string/report_apply_weight"
+            android:textColor="@color/btn_kid_secondary_text"
+            android:textSize="@dimen/text_size_body" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  字母乐园：26 个字母点读台。
+  电视 13 列 × 2 行 —— TV 1920 宽（约 960dp）扣掉 overscan 后每格约 64dp，
+  手机 10 列 × 3 行（列数由 ScreenConfig#letterColumns 按档位给出），
+  正好两行一屏放下，不用滚动；同时给底部详情面板留出高度。
+  格子高走 letter_cell_min_height 令牌（手机 62 / 平板 72 / 电视 72dp），
+  字母/音标两行用 weight 分配；格子显式 padding
+  覆盖 tv_focus_selector 自带的 12dp 内边距，否则 TV 上音标会被裁掉。
+
+  底部详情面板是这一页的核心：字母名和字母音分成两个按钮，
+  绝不合并成一个喇叭 —— 「A 叫 /eɪ/，但在 apple 里读 /æ/」是英语启蒙第一道坎。
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_kid_page"
+    android:orientation="vertical"
+    android:paddingStart="@dimen/tv_overscan_horizontal"
+    android:paddingTop="@dimen/tv_overscan_vertical"
+    android:paddingEnd="@dimen/tv_overscan_horizontal"
+    android:paddingBottom="@dimen/tv_overscan_vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/english_letter"
+        android:textColor="@color/kid_blue"
+        android:textAppearance="@style/TextAppearance.KidsMat.Headline" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:text="@string/english_letter_hint"
+        android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+
+    <!-- 26 字母网格：13 列 × 2 行 -->
+    <LinearLayout
+        android:id="@+id/grid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:layout_weight="1"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:gravity="center_vertical"
+        android:orientation="vertical" />
+
+    <!-- 详情面板：大字 + 字母名 / 字母音 两个独立按钮 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_report_card"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/spacing_xl"
+        android:paddingTop="@dimen/spacing_md"
+        android:paddingEnd="@dimen/spacing_xl"
+        android:paddingBottom="@dimen/spacing_md">
+
+        <TextView
+            android:id="@+id/tv_big_letter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:includeFontPadding="false"
+            android:minWidth="120dp"
+            android:text="Aa"
+            android:textColor="@color/kid_blue"
+            android:textSize="44sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_word"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_xl"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:text="@string/english_letter_pick"
+            android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+
+        <TextView
+            android:id="@+id/btn_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/tv_focus_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:maxWidth="300dp"
+            android:minWidth="180dp"
+            android:paddingStart="@dimen/spacing_xl"
+            android:paddingTop="@dimen/spacing_md"
+            android:paddingEnd="@dimen/spacing_xl"
+            android:paddingBottom="@dimen/spacing_md"
+            android:text="@string/english_letter_name"
+            android:textColor="@color/kid_teal"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/btn_sound"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_xl"
+            android:background="@drawable/tv_focus_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:maxWidth="300dp"
+            android:minWidth="180dp"
+            android:paddingStart="@dimen/spacing_xl"
+            android:paddingTop="@dimen/spacing_md"
+            android:paddingEnd="@dimen/spacing_xl"
+            android:paddingBottom="@dimen/spacing_md"
+            android:text="@string/english_letter_sound"
+            android:textColor="@color/kid_orange"
+            android:textSize="18sp" />
+
+    </LinearLayout>
+
+</LinearLayout>

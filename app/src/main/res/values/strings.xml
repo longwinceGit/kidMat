@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 应用名：桌面图标与首页大标题共用。四个学科名是「乐园 / 花园 / 城堡 / 小屋」，
+         「小小学堂」作为上位名，与四个子品牌同调而不撞名 -->
+    <string name="app_name">小小学堂</string>
+
+    <!-- 首页 -->
+    <string name="home_greeting">欢迎回来，小朋友 🌈</string>
+    <string name="home_subtitle">数学乐园 ⭐ 识字花园 ⭐ 拼音城堡 ⭐ 英语小屋</string>
+    <string name="home_parent_entry">👨‍👩‍👧 家长中心</string>
+    <!-- 单击弹确认、长按直进：单击原来只弹 Toast，「读屏用户 / 鼠标用户」根本进不去 -->
+    <string name="home_parent_gate_title">家长中心</string>
+    <string name="home_parent_gate_body">这里可以调整难度、查看学习报告、清空进度。请家长确认后再进入。</string>
+    <string name="home_parent_gate_yes">进入</string>
+    <string name="home_parent_gate_no">返回</string>
+    <string name="home_back_confirm">再按一次返回键退出</string>
+    <string name="entry_math_title">数学乐园</string>
+    <string name="entry_math_desc">动态出题 · 闯关挑战 · 生活场景</string>
+    <string name="entry_literacy_title">识字花园</string>
+    <string name="entry_literacy_desc">闯关 · 主题导图 · 复习卡</string>
+    <string name="entry_pinyin_title">拼音城堡</string>
+    <string name="entry_pinyin_desc">声母韵母 · 拼读工厂 · 四声辨认</string>
+    <string name="entry_english_title">英语小屋</string>
+    <string name="entry_english_desc">26 字母 · 80 主题词 · 听音选图</string>
+
+    <!-- 拼音城堡 -->
+    <string name="pinyin_home_title">拼音城堡</string>
+    <string name="pinyin_home_subtitle">认字母 · 练拼读 · 辨四声，幼小衔接第一课</string>
+    <string name="pinyin_map">拼音地图</string>
+    <string name="pinyin_map_desc">声母韵母分六类，点分类听名称，点字母听发音</string>
+    <string name="pinyin_group_initial">声母</string>
+    <string name="pinyin_group_simple_final">单韵母</string>
+    <string name="pinyin_group_compound_final">复韵母</string>
+    <string name="pinyin_group_front_nasal">前鼻韵母</string>
+    <string name="pinyin_group_back_nasal">后鼻韵母</string>
+    <string name="pinyin_group_whole">整体认读音节</string>
+    <string name="pinyin_blend">拼读工厂</string>
+    <string name="pinyin_blend_desc">b 和 a 拼成 ba，看动画学会两拼三拼</string>
+    <string name="pinyin_tone">声调舞台</string>
+    <string name="pinyin_tone_desc">一声平二声扬，四声对照一次看懂</string>
+    <!-- 卡片下的是 10 关地图，不是直接进做题；与识字花园的「闯关地图」叫法对齐 -->
+    <string name="pinyin_quiz">闯关地图</string>
+    <string name="pinyin_quiz_desc">10 关挑战，攒星星解锁新关卡</string>
+    <string name="pinyin_quiz_title">拼音闯关</string>
+    <string name="pinyin_level_map_title">拼音闯关地图</string>
+    <string name="pinyin_map_hint">点一下就能听发音 · 方向键移动 · 确定键朗读</string>
+    <string name="pinyin_blend_hint">先选声母，再选韵母，看它们拼成什么</string>
+    <string name="pinyin_blend_pick_initial">选声母</string>
+    <string name="pinyin_blend_pick_final">选韵母</string>
+    <string name="pinyin_blend_cannot">「%1$s」和「%2$s」不能拼在一起，换一个试试</string>
+    <string name="pinyin_blend_result">%1$s + %2$s = %3$s</string>
+    <string name="pinyin_tone_hint">一声平、二声扬、三声拐弯、四声降</string>
+    <string name="pinyin_tone_pick">先选一个音节，看看它的四个声调</string>
+
+    <!-- 英语小屋 -->
+    <string name="english_home_title">英语小屋</string>
+    <string name="english_home_subtitle">认字母 · 学发音 · 听懂常用词，自然拼读从这里开始</string>
+    <string name="english_letter">字母乐园</string>
+    <string name="english_letter_desc">26 个字母，字母名和字母音分开学</string>
+    <string name="english_word">单词小屋</string>
+    <string name="english_word_desc">8 个主题 80 个词，图文对照点读</string>
+    <string name="english_listen">听音选词</string>
+    <string name="english_listen_desc">听一个单词，从四张图里选出来</string>
+    <string name="english_quiz">闯关地图</string>
+    <string name="english_quiz_desc">10 关挑战，攒星星解锁新关卡</string>
+    <string name="english_quiz_title">英语闯关</string>
+    <string name="english_level_map_title">英语闯关地图</string>
+    <string name="english_listen_title">听音选词</string>
+    <string name="english_letter_hint">点一下字母就能听发音 · 字母名和字母音是两回事</string>
+    <string name="english_letter_name">字母名</string>
+    <string name="english_letter_sound">字母音</string>
+    <string name="english_letter_pick">先选一个字母，看看它叫什么、怎么读</string>
+    <string name="english_word_hint">点一下单词就能听发音 · 方向键选词，左右键切主题</string>
+    <string name="english_word_pick">先选一个主题，再点单词听读音</string>
+    <string name="english_tts_offline">网络未连接，暂时听不到发音</string>
+    <string name="english_tts_offline_quiz">听不到发音，可以先看选项里的字母</string>
+    <string name="action_back">返回</string>
+    <string name="action_again">再来一轮</string>
+    <string name="action_retry">重试</string>
+    <!-- 全局加载 / 错误遮罩（StateOverlay） -->
+    <string name="state_preparing">正在准备学习内容…</string>
+    <string name="state_load_failed">内容没能加载出来</string>
+    <string name="state_load_failed_hint">可能是数据读取出了问题，点「重试」再加载一次</string>
+    <!-- 欢迎语不再走向上合成：五条文案已录成 res/raw/welcome_*.mp3（零延迟、零网络依赖）。
+         文案留档见 docs/交互优化方案.md 第 9 章，改文案需同时重录音频。 -->
+
+    <!-- 数学域 -->
+    <string name="math_home_title">数学乐园</string>
+    <string name="math_home_subtitle">动态出题 · 越学越准 · 难度自动调节</string>
+    <string name="math_practice">每日练习</string>
+    <string name="math_practice_desc">10 道题一轮，答对越多难度越高</string>
+    <string name="math_level">闯关地图</string>
+    <string name="math_level_desc">10 关挑战，攒星星解锁新关卡</string>
+    <string name="math_scene">生活数学</string>
+    <string name="math_scene_desc">超市 · 分享 · 电梯，数学在生活中</string>
+    <!-- 第四入口：图形与时间（原学习报告位，报告已移到家长中心） -->
+    <string name="math_theme">图形与时间</string>
+    <string name="math_theme_desc">图形 · 规律 · 分类 · 认时间</string>
+    <string name="practice_title">每日练习</string>
+    <string name="practice_focus_title">%1$s 专项训练</string>
+    <string name="type_select_title">选择题型</string>
+    <string name="type_select_subtitle">每天练一种，越练越准 · 彩色圆点是难度，右侧是你的正确率</string>
+    <string name="type_mixed">随机混合</string>
+    <string name="type_not_tried">未练过</string>
+    <string name="type_acc">正确率 %1$d%%</string>
+    <string name="type_weak_mark"> ⚠</string>
+    <string name="level_title">第 %1$d 关</string>
+    <string name="level_map_title">闯关地图</string>
+    <string name="level_map_subtitle">答对 7 题以上得三星，得 1 星即可解锁下一关</string>
+    <string name="level_map_hint">方向键选择关卡 · 确定键开始挑战</string>
+    <string name="level_card_title">第 %1$d 关</string>
+    <string name="level_card_difficulty">难度 L%1$d</string>
+    <string name="quiz_progress">第 %1$d / %2$d 题</string>
+    <string name="quiz_correct_count">答对 %1$d 题</string>
+    <string name="quiz_hint">方向键选择答案 · 确定键确认</string>
+    <string name="quiz_correct">✓ 答对啦！</string>
+    <string name="quiz_wrong">✗ 正确答案是 %1$s：%2$s</string>
+    <string name="tts_correct">答对啦，真棒！</string>
+    <!-- S6-4 四段式反馈：判定语池（5 条轮换，避免同一卷内连续重复） -->
+    <string name="fb_judge_1">不对哦</string>
+    <string name="fb_judge_2">差一点</string>
+    <string name="fb_judge_3">再想想</string>
+    <string name="fb_judge_4">这次没选对</string>
+    <string name="fb_judge_5">我们来看看</string>
+    <string name="fb_you_picked">你选的是「%1$s」</string>
+    <string name="fb_answer_is">正确答案是「%1$s」</string>
+    <!-- 答案是图（听音选图的选项就是 emoji）时的正解段：念不出图，也不能念空引号 -->
+    <string name="fb_answer_pic">正确答案就是这张图</string>
+    <!-- S6-6：反馈期延迟 1.5s 淡入的跳过提示（对读屏隐藏，不产生语音） -->
+    <string name="hint_skip">确定键跳过</string>
+    <string name="summary_title_perfect">太棒了！全对</string>
+    <string name="summary_title_good">不错，继续加油</string>
+    <string name="summary_title_keep">再练一次会更好</string>
+    <!-- 分数第二段：跟在「答对数」后面，字号更小、颜色更淡 -->
+    <string name="summary_score_rest"> / %1$d 题 · 正确率 %2$d%%</string>
+
+    <!-- ================================================================ -->
+    <!-- 无障碍描述（TalkBack）                                            -->
+    <!-- 焦点元素自己念清楚「是什么 + 什么状态」，不依赖颜色与视觉位置      -->
+    <!-- ================================================================ -->
+    <string name="a11y_option">选项 %1$s，%2$s</string>
+    <string name="a11y_option_correct">%1$s，回答正确</string>
+    <string name="a11y_option_wrong">%1$s，回答错误</string>
+    <string name="a11y_option_answer">%1$s，正确答案</string>
+    <string name="a11y_stars">获得 %1$d 颗星，共 3 颗</string>
+    <string name="a11y_level_locked">%1$s，未解锁</string>
+    <string name="a11y_level_open">%1$s，已解锁，%2$s</string>
+    <string name="a11y_lit_level_open">%1$s，已掌握 %2$d 个字，共 %3$d 个</string>
+    <string name="a11y_char_mastered">%1$s，已掌握</string>
+    <string name="a11y_char_saved">%1$s，已收藏</string>
+    <string name="summary_stars_desc">获得 %1$d 颗星</string>
+    <string name="summary_dot_correct">第 %1$d 题答对</string>
+    <string name="summary_dot_wrong">第 %1$d 题答错</string>
+    <string name="summary_dot_missing">第 %1$d 题未作答</string>
+    <string name="tts_summary">本轮答对%1$d题，一共%2$d题，继续加油！</string>
+    <string name="tts_summary_perfect">全部答对，太棒了！</string>
+    <string name="tts_level_start">欢迎来到第%1$d关</string>
+    <string name="tts_scene_start">进入%1$s场景</string>
+    <string name="scenes_title">生活数学</string>
+    <string name="scenes_subtitle">把数学用起来，每个场景 5 道题</string>
+    <string name="scene_market">超市购物</string>
+    <string name="scene_market_desc">算价格 · 找零钱</string>
+    <string name="scene_share">分享时刻</string>
+    <string name="scene_share_desc">分食物 · 学加减</string>
+    <string name="scene_building">楼层电梯</string>
+    <string name="scene_building_desc">上上 · 下下 · 数楼层</string>
+    <string name="report_title">学习报告</string>
+    <string name="report_col_type">题型</string>
+    <string name="report_col_total">题数</string>
+    <string name="report_col_acc">正确率</string>
+    <string name="report_col_level">难度</string>
+    <string name="report_no_weak">暂无薄弱题型，继续保持！</string>
+    <string name="report_weak_practice">🎯 定向练薄弱</string>
+    <string name="report_apply_weight">⚖️ 加权出薄弱题</string>
+    <string name="report_weight_applied">已按薄弱点调整出题权重</string>
+    <!-- 四学科 tab（P5） -->
+    <string name="report_tab_math">数学</string>
+    <string name="report_tab_lit">识字</string>
+    <string name="report_tab_pinyin">拼音</string>
+    <string name="report_tab_english">英语</string>
+    <string name="report_subject_summary">共 %1$d 题 · 正确率 %2$s</string>
+    <string name="report_subject_summary_empty">还没有答题记录</string>
+    <string name="report_subject_empty">%1$s还没有练习记录</string>
+    <string name="report_subject_empty_hint">先去练一轮，这里就会出现每个题型的正确率</string>
+    <string name="report_weight_math_only">加权出题只对数学生效，先切到「数学」</string>
+
+    <!-- 识字域（P3） -->
+    <string name="lit_home_title">识字花园</string>
+    <string name="lit_home_subtitle">认字有计划 · 看字有字卡 · 忘不了就复习</string>
+    <string name="lit_bank">千字库</string>
+    <string name="lit_entry_level">闯关地图</string>
+    <string name="lit_entry_level_desc">10 关 · 200 字 · 三星解锁</string>
+    <string name="lit_title_bank">千字库</string>
+    <string name="lit_sub_bank">按拼音首字母找字 · 可按掌握程度筛选 · 点字看字卡</string>
+    <string name="lit_hint">方向键移动 · 确定键选择 · 返回键回上一页</string>
+    <string name="lit_btn_speak">朗读</string>
+    <string name="lit_btn_save">收进字卡</string>
+    <string name="lit_btn_saved">已收藏 ✓</string>
+    <string name="lit_saved_toast">已收进我的字卡</string>
+    <string name="lit_removed_toast">已从字卡移除</string>
+    <string name="lit_bank_total">共 %1$d 个字 · 第 %2$d / %3$d 页</string>
+    <string name="lit_cards_random">随机抽一张</string>
+    <string name="lit_cards_clear">清空收藏</string>
+    <string name="lit_evo_stage_pic">图画</string>
+    <string name="lit_evo_stage_old">古文字</string>
+    <string name="lit_evo_stage_now">现代字</string>
+    <string name="lit_family_petals">家族成员</string>
+    <!-- 识字花园首页：5 卡（今日任务条与 lit_today_* 文案已随任务条一并删除） -->
+    <string name="lit_entry_atlas">主题导图</string>
+    <string name="lit_entry_atlas_desc">5 大主题 · 每主题 20 字，点字看字卡</string>
+    <string name="lit_entry_family">字根花园</string>
+    <string name="lit_entry_family_desc">12 个字族 · 偏旁小树林，同根一起记</string>
+    <string name="lit_entry_evo">象形字</string>
+    <string name="lit_entry_evo_desc">6 个字的故事 · 图画怎么变成汉字</string>
+    <string name="lit_entry_bank_desc">1000 字 · 拼音索引 · 按掌握筛选</string>
+    <string name="lit_entry_review">复习卡</string>
+    <string name="lit_entry_review_desc">到期复习 · 常错字 · 我的收藏</string>
+
+    <!-- 识字查阅页：主题导图 / 字根花园两个入口共用一个 Fragment，靠 view 参数分视图 -->
+    <string name="lit_theme_title">主题导图</string>
+    <string name="lit_theme_sub">5 大主题 · 每主题 20 字，点字看字卡</string>
+    <string name="lit_family_title">字根花园</string>
+    <string name="lit_family_sub">12 个字族 · 选根字看一家子 · 偏旁小树林</string>
+    <string name="lit_atlas_sub">5 大主题 / 字族 / 偏旁，确定键进字卡</string>
+    <string name="lit_atlas_family_tab">字族</string>
+    <string name="lit_atlas_radical_tab">偏旁</string>
+    <string name="lit_family_pick">选一个根字，看看它的一家子</string>
+
+    <!-- 象形字页：6 个字的「图画 → 古文字 → 现代字」与来历故事 -->
+    <string name="lit_title_evo">象形字</string>
+    <string name="lit_sub_evo">古人照着样子画出来的字 · 点字看它怎么变</string>
+    <string name="lit_evo_from">从图画到汉字</string>
+    <string name="lit_evo_story">字的来历</string>
+    <string name="lit_evo_speak">听故事</string>
+
+    <!-- 字卡详情页（P3） -->
+    <string name="char_detail_title">字卡</string>
+    <string name="char_detail_back">← 返回</string>
+    <string name="char_detail_speak">🔊 听读音</string>
+    <string name="char_detail_words">组词</string>
+    <string name="char_detail_sentence">例句</string>
+    <string name="char_detail_family">字族</string>
+    <string name="char_detail_homophone">同音</string>
+    <string name="char_detail_confusable">形近</string>
+    <string name="char_detail_evolution">字形演变</string>
+    <string name="char_detail_empty">这个字还没有更多资料，先记住它的样子吧</string>
+    <string name="char_detail_unknown_pinyin">读音待补充</string>
+
+    <!-- 千字库筛选（P3） -->
+    <string name="lit_filter_all">全部</string>
+    <string name="lit_filter_mastered">已掌握</string>
+    <string name="lit_filter_unmastered">未掌握</string>
+    <string name="lit_filter_saved">收藏</string>
+    <string name="lit_zoom_index">🔤 首字母</string>
+    <string name="lit_bank_count">共 %1$d 个字</string>
+    <string name="lit_bank_index_hint">点一个字母跳到该字母开头的字</string>
+    <string name="lit_bank_empty">这个分类下还没有字</string>
+
+    <!-- 复习卡（P3：我的字卡改造） -->
+    <string name="lit_review_title">复习卡</string>
+    <string name="lit_review_sub">到期复习 · 常错字 · 我的收藏</string>
+    <string name="lit_review_due">今天该复习（%1$d）</string>
+    <string name="lit_review_wrong">常错的字（%1$d）</string>
+    <string name="lit_review_saved">收藏的字（%1$d）</string>
+    <string name="lit_review_empty">今天没有要复习的字，先去主题导图认几个吧</string>
+
+    <!-- 识字主线：闯关地图 + 8 个题型 + 掌握度（P4） -->
+    <string name="lit_map_title">识字闯关地图</string>
+    <string name="lit_map_sub">每关 20 字 · 8 题 · 三星解锁下一关</string>
+    <string name="lit_map_progress">已掌握 %1$d / %2$d 字</string>
+    <string name="lit_map_progress_empty">还没开始，从第 1 关出发吧</string>
+    <string name="lit_map_locked">🔒 通关上一关</string>
+    <string name="lit_level_title">第 %1$d 关 · %2$s</string>
+    <string name="lit_level_summary">本关已掌握 %1$d / %2$d 字</string>
+    <string name="lit_level_unlock">第 %1$d 关已解锁！</string>
+    <string name="lit_review_quiz_title">复习 %1$d 个字</string>
+    <string name="lit_review_quiz_fallback">再练几个常错的字</string>
+    <string name="lit_review_summary">今天还有 %1$d 个字要复习</string>
+    <string name="lit_char_quiz_title">练一练「%1$s」</string>
+    <string name="lit_review_start">▶ 开始复习</string>
+    <string name="lit_review_none">没有到期的字，先闯一关吧</string>
+    <string name="char_detail_practice">✏️ 练 5 题</string>
+
+    <!-- 家长中心（P4） -->
+    <string name="parent_home_title">家长中心</string>
+    <string name="parent_home_subtitle">学习概览 · 学习报告 · 练习复盘 · 家长设置</string>
+    <string name="parent_overview_title">学习概览</string>
+    <string name="parent_stat_total">累计答题</string>
+    <string name="parent_stat_accuracy">总正确率</string>
+    <string name="parent_stat_stars">闯关星星</string>
+    <string name="parent_stat_stars_empty">闯关星星 · 去闯关赢星星</string>
+    <string name="parent_stat_chars">收藏汉字</string>
+    <string name="parent_stat_empty">尚无记录</string>
+    <string name="parent_entry_report">📊 学习报告</string>
+    <string name="parent_entry_report_desc">四学科题型正确率 · 一键练薄弱</string>
+    <string name="parent_entry_review">🔍 练习复盘</string>
+    <string name="parent_entry_review_desc">回看每轮练了什么、哪道答错了</string>
+    <string name="parent_entry_settings">⚙️ 家长设置</string>
+    <string name="parent_entry_settings_desc">童声试听 · 数据清空 · 隐私说明</string>
+    <string name="parent_hint">方向键选择 · 确定键进入 · 返回键回首页</string>
+
+    <string name="parent_review_title">练习复盘</string>
+    <string name="parent_review_subtitle">每轮练习都可回看 · 最多保留 50 条</string>
+    <string name="parent_review_empty">还没有练习记录，去数学乐园或识字花园做几道题吧</string>
+    <string name="parent_review_item">%1$s · %2$d 题 · 答对 %3$d 题</string>
+    <string name="parent_review_mode_practice">每日练习</string>
+    <string name="parent_review_mode_level">闯关练习</string>
+    <string name="parent_review_mode_scene">生活数学</string>
+    <string name="parent_review_mode_focus">专项训练</string>
+    <string name="parent_review_mode_lit">识字闯关</string>
+    <string name="parent_review_mode_theme">主题练习</string>
+    <string name="parent_review_seed">seed %1$d</string>
+    <string name="parent_review_detail_title">复盘详情</string>
+    <string name="parent_review_summary">%1$s · 共 %2$d 题 · 答对 %3$d 题</string>
+    <string name="parent_review_q">第 %1$d 题</string>
+    <string name="parent_review_your_answer">你的选择：%1$s</string>
+    <string name="parent_review_correct_answer">正确答案：%1$s</string>
+    <string name="parent_review_right">✓ 答对了</string>
+    <string name="parent_review_wrong">✗ 答错了</string>
+    <string name="parent_review_speak">按确定键朗读这道题</string>
+    <string name="parent_review_legacy">这条记录没有逐题明细（旧版本生成），seed 仍可用于技术追溯。</string>
+
+    <string name="parent_settings_title">家长设置</string>
+    <string name="parent_settings_subtitle">所有数据仅保存在本机，不上传云端</string>
+    <string name="parent_settings_voice">🔊 语音设置</string>
+    <string name="parent_settings_voice_desc">开关 / 语速 / 试听</string>
+    <string name="parent_settings_guide">🎮 遥控器指南</string>
+    <string name="parent_settings_guide_desc">查看方向键 / 确定键 / 返回键用法</string>
+    <string name="parent_settings_clear_records">🧹 清空练习记录</string>
+    <string name="parent_settings_clear_cards">🧹 清空收藏字卡</string>
+    <string name="parent_settings_clear_all">⚠️ 清空全部学习数据</string>
+    <string name="parent_settings_privacy">隐私说明：无广告 · 无社交 · 数据仅存本机</string>
+    <string name="parent_settings_tts_sample">小朋友你好，我是你的学习小伙伴，我们一起加油吧</string>
+    <!-- 语音设置弹窗 -->
+    <string name="voice_settings_title">语音设置</string>
+    <string name="voice_toggle_on">🔊 语音播报：开</string>
+    <string name="voice_toggle_off">🔇 语音播报：关</string>
+    <string name="voice_rate_slow">🐢 语速：慢</string>
+    <string name="voice_rate_normal">🚶 语速：标准</string>
+    <string name="voice_rate_fast">🐇 语速：快</string>
+    <string name="voice_sample">▶ 试听一句</string>
+    <string name="pinyin_audio_missing">这个发音暂时没有准备好</string>
+    <string name="parent_confirm_title">请确认</string>
+    <string name="parent_confirm_clear_all">将清空所有答题统计、闯关星星、练习记录、收藏字卡和难度进度，且无法恢复。确定继续吗？</string>
+    <string name="parent_confirm_clear_records">将清空全部练习复盘记录，答题统计保留。确定继续吗？</string>
+    <string name="parent_confirm_clear_cards">将清空全部收藏字卡。确定继续吗？</string>
+    <string name="parent_confirm_yes">确定清空</string>
+    <string name="parent_confirm_no">取消</string>
+    <string name="parent_cleared">已清空</string>
+
+    <!-- TV 通用文案 -->
+    <string name="tv_action_2">使用指南</string>
+    <string name="tv_hint">使用遥控器 方向键 移动焦点 · 确定键 选择 · 返回键 返回上一页</string>
+    <string name="tv_guide_title">遥控器操作指南</string>
+    <string name="tv_guide_content">方向键：在卡片间移动焦点\n确定键：打开选中的功能\n返回键：返回上一页或退出\n主页键：返回电视桌面</string>
+    <string name="tv_guide_close">知道了</string>
+    <string name="report_subtitle">按学科看各题型正确率 · 红色是薄弱项，要多练</string>
+    <string name="report_note_summary">已保存 %1$d 次练习记录 · %2$d 个题型还没练过</string>
+    <string name="report_lit_mastered">已掌握汉字 %1$d/%2$d · 今天待复习 %3$d 字</string>
+    <string name="type_mixed_chip">智能混合出题</string>
+    <string name="type_coming_soon">🌟 敬请期待</string>
+    <string name="example_like">像「%1$s」</string>
+</resources>

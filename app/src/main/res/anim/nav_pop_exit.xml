@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  返回时被关掉的页面：淡出到 0，200ms。
+  这一层是真的要消失，所以淡到底；同时下层在 nav_pop_enter 里从 0.7 升起，
+  两层叠加始终有画面，不会黑闪。
+-->
+<alpha xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="200"
+    android:fromAlpha="1.0"
+    android:interpolator="@android:interpolator/accelerate_quad"
+    android:toAlpha="0.0" />

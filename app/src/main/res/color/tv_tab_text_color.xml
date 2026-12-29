@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 学科 tab 文字色：聚焦或选中时走主色，其余走次要色 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true" android:color="@color/primary" />
+    <item android:state_selected="true" android:color="@color/primary" />
+    <item android:color="@color/text_body_secondary" />
+</selector>

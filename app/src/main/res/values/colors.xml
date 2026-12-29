@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调：靛蓝 -->
+    <color name="primary">#1565C0</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#D1E4FF</color>
+    <color name="on_primary_container">#001D36</color>
+
+    <!-- 辅色：蓝灰 -->
+    <color name="secondary">#546E7A</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="secondary_container">#CFD8DC</color>
+    <color name="on_secondary_container">#0D1F29</color>
+
+    <!-- 强调色：琥珀 -->
+    <color name="tertiary">#E65100</color>
+    <color name="on_tertiary">#FFFFFF</color>
+    <color name="tertiary_container">#FFDCC2</color>
+    <color name="on_tertiary_container">#331400</color>
+
+    <!-- 表面/背景 -->
+    <color name="surface">#FFFBFE</color>
+    <color name="on_surface">#1C1B1A</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="on_surface_variant">#49454E</color>
+
+    <color name="background">#FAFAFA</color>
+    <color name="on_background">#1C1B1A</color>
+
+    <color name="error">#BA1A1A</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <color name="outline">#79747E</color>
+    <color name="outline_variant">#C4C6D0</color>
+
+    <color name="divider">#E0E0E0</color>
+
+    <!-- ================================================================ -->
+    <!-- 语义色令牌 (Semantic Color)                                     -->
+    <!-- ================================================================ -->
+
+    <!-- 文字语义色 -->
+    <color name="text_title">@color/on_surface</color>
+    <color name="text_body">@color/on_surface</color>
+    <color name="text_body_secondary">@color/on_surface_variant</color>
+    <color name="text_caption">@color/outline</color>
+    <color name="text_accent">@color/tertiary</color>
+    <color name="text_on_primary">@color/on_primary</color>
+
+    <!-- 背景语义色 -->
+    <color name="bg_page">@color/background</color>
+    <color name="bg_card">@color/surface</color>
+    <color name="bg_card_elevated">@color/surface_variant</color>
+
+    <!-- 状态语义色 -->
+    <color name="state_success">#2E7D32</color>
+    <color name="state_error">@color/error</color>
+
+    <!-- 答题反馈容器色：选项答对/答错时的淡色填充 -->
+    <color name="success_container">#C8E6C9</color>
+    <color name="error_container">#FFDAD6</color>
+
+    <!-- ================================================================ -->
+    <!-- 儿童童趣色板：入口卡片徽章底色 + 标题强调色（绘本马卡龙系）        -->
+    <!-- 容器色做徽章底、强调色做卡标题文字，正文对比度均 >= 3:1（大字号） -->
+    <!-- ================================================================ -->
+    <color name="kid_orange_container">#FFE9D6</color>
+    <color name="kid_orange">#E64A19</color>
+    <color name="kid_green_container">#DCF2DC</color>
+    <color name="kid_green">#2E7D32</color>
+    <color name="kid_purple_container">#E6DDF5</color>
+    <color name="kid_purple">#5E35B1</color>
+    <color name="kid_blue_container">#D6E8FF</color>
+    <color name="kid_blue">#1565C0</color>
+    <color name="kid_amber_container">#FFF1C2</color>
+    <color name="kid_amber">#9A6700</color>
+    <color name="kid_pink_container">#FFDCE8</color>
+    <color name="kid_pink">#C2185B</color>
+    <color name="kid_teal_container">#CFEFEA</color>
+    <color name="kid_teal">#00897B</color>
+
+    <!-- ================================================================ -->
+    <!-- 数的组成分合树：已知位跟随主题表面色、未知位固定淡黄底橙边        -->
+    <!-- 已知位必须走 @color/surface + @color/on_surface：暗色主题下        -->
+    <!-- on_surface 是浅色，配硬编码白底会把数字洗成「白底浅灰字」         -->
+    <!-- 对比度：on_surface on surface ≈ 16:1（明）/ 14:1（暗）；           -->
+    <!-- 问号 #B45309 on #FAEEDA ≈ 4.9:1                                    -->
+    <!-- ================================================================ -->
+    <color name="compose_node_fill">@color/surface</color>
+    <color name="compose_node_stroke">@color/outline</color>
+    <color name="compose_node_text">@color/on_surface</color>
+    <color name="compose_unknown_container">#FAEEDA</color>
+    <color name="compose_unknown_stroke">#EF9F27</color>
+    <color name="compose_unknown_text">#B45309</color>
+    <color name="compose_line">@color/outline</color>
+
+    <!-- 结算页星星：亮金 = 已获得，灰 = 未获得（同一 ★ 字形，只换颜色） -->
+    <color name="summary_star_on">#F5A623</color>
+    <color name="summary_star_off">@color/outline_variant</color>
+
+    <!-- ================================================================ -->
+    <!-- 认识时间钟面：表盘走主题表面色，指针走 on_surface                  -->
+    <!-- 同样不能硬编码白底黑针：暗色主题下 on_surface 是浅色，             -->
+    <!-- 白底配浅色指针等于看不见                                          -->
+    <!-- ================================================================ -->
+    <color name="clock_face_fill">@color/surface</color>
+    <color name="clock_face_stroke">@color/outline</color>
+    <color name="clock_mark">@color/outline</color>
+    <color name="clock_number">@color/on_surface</color>
+    <color name="clock_hand">@color/on_surface</color>
+</resources>

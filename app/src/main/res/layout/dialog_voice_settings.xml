@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  家长中心·语音设置弹窗：总开关 / 语速 / 试听。
+  做成弹窗而不是往设置网格里加卡片：原网格是 2×2 + 第 5 项独占一行，
+  TV 一屏高度已经用满，直接加两项会把「清空数据」挤出屏幕（见 ParentSettingsFragment 注释）。
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_card"
+    android:orientation="vertical"
+    android:minWidth="@dimen/tv_card_min_width"
+    android:padding="@dimen/spacing_xxl">
+
+    <TextView
+        android:id="@+id/tv_voice_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/voice_settings_title"
+        android:textAppearance="@style/TextAppearance.KidsMat.SectionTitle" />
+
+    <!-- 语音总开关 -->
+    <TextView
+        android:id="@+id/btn_voice_toggle"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/tv_button_min_height"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:background="@drawable/tv_focus_selector"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:stateListAnimator="@animator/tv_focus_scale"
+        android:textAppearance="@style/TextAppearance.KidsMat.CardTitle"
+        android:textColor="@color/text_accent" />
+
+    <!-- 语速档位（循环切换） -->
+    <TextView
+        android:id="@+id/btn_voice_rate"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/tv_button_min_height"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:background="@drawable/tv_focus_selector"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:stateListAnimator="@animator/tv_focus_scale"
+        android:textAppearance="@style/TextAppearance.KidsMat.CardTitle"
+        android:textColor="@color/text_accent" />
+
+    <!-- 试听 -->
+    <TextView
+        android:id="@+id/btn_voice_sample"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/tv_button_min_height"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:background="@drawable/tv_focus_selector"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:stateListAnimator="@animator/tv_focus_scale"
+        android:text="@string/voice_sample"
+        android:textAppearance="@style/TextAppearance.KidsMat.CardTitle"
+        android:textColor="@color/text_accent" />
+
+    <TextView
+        android:id="@+id/btn_voice_close"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/tv_button_min_height"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:background="@drawable/tv_focus_selector"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:stateListAnimator="@animator/tv_focus_scale"
+        android:text="@string/tv_guide_close"
+        android:textAppearance="@style/TextAppearance.KidsMat.CardTitle"
+        android:textColor="@color/text_accent" />
+
+</LinearLayout>

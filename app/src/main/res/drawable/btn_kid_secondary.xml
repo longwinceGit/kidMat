@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 次行动按钮：默认白底橙描边，聚焦与主按钮同款淡橙底粗橙描边 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kid_orange" />
+            <stroke android:width="@dimen/tv_focus_stroke" android:color="@color/on_primary" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/kid_orange_container" />
+            <stroke android:width="@dimen/tv_focus_stroke" android:color="@color/kid_orange" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/bg_card" />
+            <stroke android:width="@dimen/stroke_normal" android:color="@color/kid_orange" />
+            <corners android:radius="999dp" />
+        </shape>
+    </item>
+</selector>

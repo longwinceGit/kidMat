@@ -1,0 +1,122 @@
+[
+  {
+    "pattern": "What's this? — It's a {0}.",
+    "answer": "cat",
+    "theme": "animal",
+    "level": 5
+  },
+  {
+    "pattern": "What's this? — It's a {0}.",
+    "answer": "dog",
+    "theme": "animal",
+    "level": 5
+  },
+  {
+    "pattern": "What colour is it? — It's {0}.",
+    "answer": "red",
+    "theme": "color",
+    "level": 5
+  },
+  {
+    "pattern": "What colour is it? — It's {0}.",
+    "answer": "blue",
+    "theme": "color",
+    "level": 5
+  },
+  {
+    "pattern": "How many? — {0}.",
+    "answer": "five",
+    "theme": "number",
+    "level": 3
+  },
+  {
+    "pattern": "How many? — {0}.",
+    "answer": "three",
+    "theme": "number",
+    "level": 3
+  },
+  {
+    "pattern": "I like {0}.",
+    "answer": "apples",
+    "theme": "fruit",
+    "level": 5
+  },
+  {
+    "pattern": "I like {0}.",
+    "answer": "bananas",
+    "theme": "fruit",
+    "level": 5
+  },
+  {
+    "pattern": "This is my {0}.",
+    "answer": "mom",
+    "theme": "family",
+    "level": 5
+  },
+  {
+    "pattern": "This is my {0}.",
+    "answer": "dad",
+    "theme": "family",
+    "level": 5
+  },
+  {
+    "pattern": "I can see a {0}.",
+    "answer": "bird",
+    "theme": "animal",
+    "level": 4
+  },
+  {
+    "pattern": "I can see a {0}.",
+    "answer": "fish",
+    "theme": "animal",
+    "level": 4
+  },
+  {
+    "pattern": "I go to school by {0}.",
+    "answer": "bus",
+    "theme": "vehicle",
+    "level": 5
+  },
+  {
+    "pattern": "I go to school by {0}.",
+    "answer": "bike",
+    "theme": "vehicle",
+    "level": 5
+  },
+  {
+    "pattern": "Touch your {0}.",
+    "answer": "nose",
+    "theme": "body",
+    "level": 4
+  },
+  {
+    "pattern": "Touch your {0}.",
+    "answer": "head",
+    "theme": "body",
+    "level": 4
+  },
+  {
+    "pattern": "It is {0} today.",
+    "answer": "hot",
+    "theme": "weather",
+    "level": 5
+  },
+  {
+    "pattern": "It is {0} today.",
+    "answer": "cold",
+    "theme": "weather",
+    "level": 5
+  },
+  {
+    "pattern": "I have two {0}.",
+    "answer": "eyes",
+    "theme": "body",
+    "level": 4
+  },
+  {
+    "pattern": "I have ten {0}.",
+    "answer": "fingers",
+    "theme": "body",
+    "level": 5
+  }
+]

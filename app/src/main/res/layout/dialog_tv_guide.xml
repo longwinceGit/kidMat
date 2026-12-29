@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_card"
+    android:orientation="vertical"
+    android:minWidth="@dimen/tv_card_min_width"
+    android:padding="@dimen/spacing_xxl">
+
+    <TextView
+        android:id="@+id/tv_guide_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/tv_guide_title"
+        android:textAppearance="@style/TextAppearance.KidsMat.SectionTitle" />
+
+    <TextView
+        android:id="@+id/tv_guide_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:textAppearance="@style/TextAppearance.KidsMat.Body" />
+
+    <TextView
+        android:id="@+id/btn_guide_close"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/tv_button_min_height"
+        android:layout_marginTop="@dimen/spacing_xxl"
+        android:background="@drawable/tv_focus_selector"
+        android:clickable="true"
+        android:focusable="true"
+        android:gravity="center"
+        android:stateListAnimator="@animator/tv_focus_scale"
+        android:text="@string/tv_guide_close"
+        android:textAppearance="@style/TextAppearance.KidsMat.CardTitle"
+        android:textColor="@color/text_accent" />
+
+</LinearLayout>

@@ -1,0 +1,422 @@
+[
+  {
+    "family": "-at",
+    "vowel": "a",
+    "words": [
+      {
+        "word": "cat",
+        "zh": "猫"
+      },
+      {
+        "word": "bat",
+        "zh": "蝙蝠"
+      },
+      {
+        "word": "hat",
+        "zh": "帽子"
+      },
+      {
+        "word": "mat",
+        "zh": "垫子"
+      },
+      {
+        "word": "rat",
+        "zh": "老鼠"
+      }
+    ]
+  },
+  {
+    "family": "-an",
+    "vowel": "a",
+    "words": [
+      {
+        "word": "can",
+        "zh": "罐头"
+      },
+      {
+        "word": "fan",
+        "zh": "扇子"
+      },
+      {
+        "word": "man",
+        "zh": "男人"
+      },
+      {
+        "word": "pan",
+        "zh": "平底锅"
+      },
+      {
+        "word": "van",
+        "zh": "面包车"
+      }
+    ]
+  },
+  {
+    "family": "-ap",
+    "vowel": "a",
+    "words": [
+      {
+        "word": "cap",
+        "zh": "帽子"
+      },
+      {
+        "word": "map",
+        "zh": "地图"
+      },
+      {
+        "word": "nap",
+        "zh": "小睡"
+      },
+      {
+        "word": "tap",
+        "zh": "水龙头"
+      }
+    ]
+  },
+  {
+    "family": "-ag",
+    "vowel": "a",
+    "words": [
+      {
+        "word": "bag",
+        "zh": "包"
+      },
+      {
+        "word": "tag",
+        "zh": "标签"
+      },
+      {
+        "word": "wag",
+        "zh": "摇摆"
+      }
+    ]
+  },
+  {
+    "family": "-ig",
+    "vowel": "i",
+    "words": [
+      {
+        "word": "big",
+        "zh": "大的"
+      },
+      {
+        "word": "dig",
+        "zh": "挖"
+      },
+      {
+        "word": "pig",
+        "zh": "猪"
+      },
+      {
+        "word": "wig",
+        "zh": "假发"
+      }
+    ]
+  },
+  {
+    "family": "-in",
+    "vowel": "i",
+    "words": [
+      {
+        "word": "bin",
+        "zh": "垃圾桶"
+      },
+      {
+        "word": "pin",
+        "zh": "别针"
+      },
+      {
+        "word": "win",
+        "zh": "赢"
+      },
+      {
+        "word": "fin",
+        "zh": "鱼鳍"
+      }
+    ]
+  },
+  {
+    "family": "-it",
+    "vowel": "i",
+    "words": [
+      {
+        "word": "bit",
+        "zh": "一点"
+      },
+      {
+        "word": "fit",
+        "zh": "合适"
+      },
+      {
+        "word": "hit",
+        "zh": "打"
+      },
+      {
+        "word": "sit",
+        "zh": "坐"
+      }
+    ]
+  },
+  {
+    "family": "-id",
+    "vowel": "i",
+    "words": [
+      {
+        "word": "bid",
+        "zh": "出价"
+      },
+      {
+        "word": "did",
+        "zh": "做"
+      },
+      {
+        "word": "kid",
+        "zh": "小孩"
+      }
+    ]
+  },
+  {
+    "family": "-og",
+    "vowel": "o",
+    "words": [
+      {
+        "word": "dog",
+        "zh": "狗"
+      },
+      {
+        "word": "fog",
+        "zh": "雾"
+      },
+      {
+        "word": "log",
+        "zh": "木头"
+      }
+    ]
+  },
+  {
+    "family": "-op",
+    "vowel": "o",
+    "words": [
+      {
+        "word": "cop",
+        "zh": "警察"
+      },
+      {
+        "word": "hop",
+        "zh": "跳"
+      },
+      {
+        "word": "mop",
+        "zh": "拖把"
+      },
+      {
+        "word": "top",
+        "zh": "顶部"
+      }
+    ]
+  },
+  {
+    "family": "-ot",
+    "vowel": "o",
+    "words": [
+      {
+        "word": "hot",
+        "zh": "热"
+      },
+      {
+        "word": "pot",
+        "zh": "锅"
+      },
+      {
+        "word": "dot",
+        "zh": "点"
+      }
+    ]
+  },
+  {
+    "family": "-ug",
+    "vowel": "u",
+    "words": [
+      {
+        "word": "bug",
+        "zh": "虫子"
+      },
+      {
+        "word": "hug",
+        "zh": "拥抱"
+      },
+      {
+        "word": "mug",
+        "zh": "杯子"
+      },
+      {
+        "word": "rug",
+        "zh": "地毯"
+      }
+    ]
+  },
+  {
+    "family": "-un",
+    "vowel": "u",
+    "words": [
+      {
+        "word": "bun",
+        "zh": "小面包"
+      },
+      {
+        "word": "fun",
+        "zh": "好玩"
+      },
+      {
+        "word": "run",
+        "zh": "跑"
+      },
+      {
+        "word": "sun",
+        "zh": "太阳"
+      }
+    ]
+  },
+  {
+    "family": "-ut",
+    "vowel": "u",
+    "words": [
+      {
+        "word": "but",
+        "zh": "但是"
+      },
+      {
+        "word": "cut",
+        "zh": "切"
+      },
+      {
+        "word": "nut",
+        "zh": "坚果"
+      }
+    ]
+  },
+  {
+    "family": "-ub",
+    "vowel": "u",
+    "words": [
+      {
+        "word": "cub",
+        "zh": "幼崽"
+      },
+      {
+        "word": "rub",
+        "zh": "搓"
+      },
+      {
+        "word": "tub",
+        "zh": "浴盆"
+      }
+    ]
+  },
+  {
+    "family": "-ed",
+    "vowel": "e",
+    "words": [
+      {
+        "word": "bed",
+        "zh": "床"
+      },
+      {
+        "word": "red",
+        "zh": "红色"
+      }
+    ]
+  },
+  {
+    "family": "-en",
+    "vowel": "e",
+    "words": [
+      {
+        "word": "hen",
+        "zh": "母鸡"
+      },
+      {
+        "word": "pen",
+        "zh": "钢笔"
+      },
+      {
+        "word": "ten",
+        "zh": "十"
+      }
+    ]
+  },
+  {
+    "family": "-et",
+    "vowel": "e",
+    "words": [
+      {
+        "word": "get",
+        "zh": "得到"
+      },
+      {
+        "word": "jet",
+        "zh": "喷气机"
+      },
+      {
+        "word": "net",
+        "zh": "网"
+      },
+      {
+        "word": "pet",
+        "zh": "宠物"
+      },
+      {
+        "word": "wet",
+        "zh": "湿"
+      }
+    ]
+  },
+  {
+    "family": "-ad",
+    "vowel": "a",
+    "words": [
+      {
+        "word": "bad",
+        "zh": "坏的"
+      },
+      {
+        "word": "dad",
+        "zh": "爸爸"
+      },
+      {
+        "word": "had",
+        "zh": "有过"
+      },
+      {
+        "word": "mad",
+        "zh": "生气"
+      },
+      {
+        "word": "sad",
+        "zh": "难过"
+      }
+    ]
+  },
+  {
+    "family": "-ip",
+    "vowel": "i",
+    "words": [
+      {
+        "word": "dip",
+        "zh": "蘸"
+      },
+      {
+        "word": "hip",
+        "zh": "屁股"
+      },
+      {
+        "word": "lip",
+        "zh": "嘴唇"
+      },
+      {
+        "word": "rip",
+        "zh": "撕"
+      }
+    ]
+  }
+]

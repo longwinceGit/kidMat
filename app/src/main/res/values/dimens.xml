@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================================================================ -->
+    <!-- 间距令牌 (Spacing) — 基准 4dp grid                              -->
+    <!-- ================================================================ -->
+    <dimen name="spacing_xs">2dp</dimen>
+    <dimen name="spacing_sm">4dp</dimen>
+    <dimen name="spacing_md">8dp</dimen>
+    <dimen name="spacing_lg">12dp</dimen>
+    <dimen name="spacing_xl">16dp</dimen>
+    <dimen name="spacing_xxl">24dp</dimen>
+    <dimen name="spacing_xxxl">32dp</dimen>
+    <dimen name="spacing_huge">48dp</dimen>
+    <!-- 图形题干（分合树/钟面）时选项行的间距：图形本身已经很高，48dp 会把反馈行挤下去 -->
+    <dimen name="graphic_option_gap">24dp</dimen>
+
+    <!-- 语义间距 -->
+    <dimen name="spacing_page_horizontal">@dimen/spacing_xl</dimen>
+    <dimen name="spacing_page_top">@dimen/spacing_xl</dimen>
+    <dimen name="spacing_card_padding">@dimen/spacing_xl</dimen>
+    <dimen name="spacing_card_gap">@dimen/spacing_lg</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 排版令牌 (Typography)                                           -->
+    <!-- ================================================================ -->
+    <dimen name="text_size_caption">11sp</dimen>
+    <dimen name="text_size_tag">10sp</dimen>
+    <!-- S6-6：反馈区「确定键跳过」小字（延迟 1.5s 淡入，对读屏隐藏） -->
+    <dimen name="text_size_hint_skip">12sp</dimen>
+    <dimen name="text_size_body_sm">13sp</dimen>
+    <dimen name="text_size_body">14sp</dimen>
+    <dimen name="text_size_title_card">15sp</dimen>
+    <dimen name="text_size_title">16sp</dimen>
+    <dimen name="text_size_headline">20sp</dimen>
+    <dimen name="text_size_display">28sp</dimen>
+    <dimen name="text_size_emoji">48sp</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 学科网格专用字号 (Grid Typography)                              -->
+    <!-- 这五个令牌原先是 Java 里的裸数字（setTextSize(22) 之类），        -->
+    <!-- 手机/平板/电视共用一套值，导致电视上字太小、手机上又可能撑破格子。 -->
+    <!-- 现按屏宽分四档定义，Java 只引令牌，不再出现裸 sp。                -->
+    <!-- ================================================================ -->
+    <!-- 字母乐园：大写字母主体 -->
+    <dimen name="text_size_letter_glyph">18sp</dimen>
+    <!-- 字母乐园：字母下方音标（/eɪ/ 这类，宽度受限，比主体小一档） -->
+    <dimen name="text_size_pron">11sp</dimen>
+    <!-- 拼音地图：声母/韵母字母主体 -->
+    <dimen name="text_size_pinyin_glyph">22sp</dimen>
+    <!-- 拼音声调/拼读：行内音节 chip -->
+    <dimen name="text_size_pinyin_chip">22sp</dimen>
+    <!-- 拼音声调页：行内带调大字母（行高 58dp 固定，字号上限受行高约束） -->
+    <dimen name="text_size_pinyin_tone_glyph">28sp</dimen>
+    <!-- 单词小屋：英文单词 -->
+    <dimen name="text_size_word_en">15sp</dimen>
+    <!-- 单词小屋：单词下的中文释义（辅助信息，最小可读档） -->
+    <dimen name="text_size_word_zh">12sp</dimen>
+
+    <!-- 字母乐园格子高度：字母 + 音标两行 + 焦点描边余量 -->
+    <dimen name="letter_cell_min_height">62dp</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 圆角令牌 (Shape)                                                -->
+    <!-- ================================================================ -->
+    <dimen name="radius_none">0dp</dimen>
+    <dimen name="radius_small">8dp</dimen>
+    <dimen name="radius_medium">12dp</dimen>
+    <dimen name="radius_large">16dp</dimen>
+    <dimen name="radius_xlarge">24dp</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 阴影令牌 (Elevation)                                            -->
+    <!-- ================================================================ -->
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_card">1dp</dimen>
+    <dimen name="elevation_card_raised">2dp</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 描边令牌 (Stroke)                                               -->
+    <!-- ================================================================ -->
+    <dimen name="stroke_none">0dp</dimen>
+    <dimen name="stroke_thin">0.5dp</dimen>
+    <dimen name="stroke_normal">1dp</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 动效时长 (Motion Duration)                                      -->
+    <!-- ================================================================ -->
+    <integer name="duration_fast">150</integer>
+    <integer name="duration_normal">300</integer>
+    <integer name="duration_slow">500</integer>
+
+    <!-- ================================================================ -->
+    <!-- TV 专属令牌 (Television)                                         -->
+    <!-- 手机默认取小值；values-television / values-sw720dp 中覆盖为大屏值  -->
+    <!-- ================================================================ -->
+    <!-- 过扫描安全区：避免电视边缘裁切 UI -->
+    <dimen name="tv_overscan_horizontal">16dp</dimen>
+    <dimen name="tv_overscan_vertical">16dp</dimen>
+    <!-- 遥控器焦点态描边与内边距 -->
+    <dimen name="tv_focus_stroke">2dp</dimen>
+    <dimen name="tv_focus_padding">8dp</dimen>
+    <!-- 焦点卡片最小尺寸：遥控器可辨识目标 -->
+    <dimen name="tv_card_min_width">160dp</dimen>
+    <dimen name="tv_button_min_height">48dp</dimen>
+    <dimen name="tv_poster_width">160dp</dimen>
+    <dimen name="tv_poster_height">90dp</dimen>
+
+    <!-- 儿童入口卡彩色徽章：圆形底 + 大号 emoji -->
+    <dimen name="kid_badge_size">56dp</dimen>
+    <dimen name="kid_badge_emoji">26sp</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 识字域专用字号（语义令牌，随 sw 档缩放）                          -->
+    <!-- ================================================================ -->
+    <dimen name="lit_tab_text">16sp</dimen>
+    <dimen name="lit_char_text">20sp</dimen>
+    <dimen name="lit_char_big_text">22sp</dimen>
+    <dimen name="lit_petal_text">24sp</dimen>
+    <dimen name="lit_option_text">22sp</dimen>
+    <dimen name="lit_action_text">16sp</dimen>
+    <dimen name="lit_speak_text">14sp</dimen>
+    <dimen name="lit_evo_now_text">36sp</dimen>
+    <dimen name="lit_dialog_zi_text">40sp</dimen>
+    <!-- 字卡详情页（P3） -->
+    <dimen name="char_detail_zi">76sp</dimen>
+    <dimen name="char_detail_frame">116dp</dimen>
+    <dimen name="char_detail_pinyin">24sp</dimen>
+    <dimen name="char_detail_value_text">18sp</dimen>
+    <dimen name="char_detail_chip_text">22sp</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 数的组成分合树（ComposeTreeView）                                -->
+    <!-- 60dp 节点 ×2 行 + 18dp 行距 = 138dp 内容高，加 10dp 焦点留边 =     -->
+    <!-- 158dp；整树 166×158dp，题干区加树后整页约 339dp（TV 可视 357dp）  -->
+    <!-- ================================================================ -->
+    <dimen name="compose_node_size">60dp</dimen>
+    <dimen name="compose_node_gap">26dp</dimen>
+    <dimen name="compose_node_row_gap">18dp</dimen>
+    <dimen name="compose_node_text">30sp</dimen>
+    <dimen name="compose_node_stroke">2dp</dimen>
+    <dimen name="compose_line_stroke">2dp</dimen>
+    <!-- 焦点卡留边：节点离卡片边框的呼吸空间 -->
+    <dimen name="compose_tree_inset">10dp</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 结算结果卡片                                                     -->
+    <!-- TV 可视高 357dp（根布局已扣 16dp 过扫描）：徽章 64 + 标题 28 +     -->
+    <!-- 分数 42 + 点位 14 + 星星 30 + 明细 2×20 + 按钮 36 + 间距 ≈ 320dp  -->
+    <!-- ================================================================ -->
+    <dimen name="summary_badge_size">64dp</dimen>
+    <dimen name="summary_badge_text">32sp</dimen>
+    <dimen name="summary_score_text">34sp</dimen>
+    <dimen name="summary_dot_size">14dp</dimen>
+    <dimen name="summary_dot_gap">8dp</dimen>
+    <dimen name="summary_star_text">24sp</dimen>
+    <dimen name="summary_button_width">140dp</dimen>
+
+    <!-- 全局加载/错误遮罩（StateOverlay）：卡片最小宽度与转圈大小 -->
+    <dimen name="state_card_min_width">280dp</dimen>
+    <dimen name="state_progress_size">48dp</dimen>
+
+    <!-- ================================================================ -->
+    <!-- 认识时间钟面（ClockView）                                        -->
+    <!-- 表盘 150dp + 10dp 焦点留边 ×2 = 170dp；实测答题页此前的          -->
+    <!-- 160dp 版本反馈行落在 341dp、底部提示在 379dp，加 10dp 仍不冲突    -->
+    <!-- ================================================================ -->
+    <dimen name="clock_dial_size">156dp</dimen>
+    <dimen name="clock_inset">10dp</dimen>
+    <dimen name="clock_rim_stroke">3dp</dimen>
+    <dimen name="clock_tick_stroke">2.5dp</dimen>
+    <dimen name="clock_tick_gap">4dp</dimen>
+    <dimen name="clock_tick_len">4dp</dimen>
+    <!-- 数字：3/6/9/12 粗体 18sp，其余 15sp。数字环半径 = 表盘半径 − 21dp， -->
+    <!-- 相邻数字中心距约 25dp，15sp 的「11」约 16dp 宽，留 9dp 间隙不再挤   -->
+    <dimen name="clock_number_text">18sp</dimen>
+    <dimen name="clock_number_text_minor">15sp</dimen>
+    <dimen name="clock_number_inset">19dp</dimen>
+    <!-- 表盘与焦点卡之间的留白：不留的话蓝色焦点框会正切在表盘边缘上 -->
+    <dimen name="clock_card_gap">5dp</dimen>
+    <!-- 指针必须停在数字环内侧：分针 37dp < 数字内缘约 40dp，不与数字相撞 -->
+    <dimen name="clock_hour_hand_len">28dp</dimen>
+    <dimen name="clock_hour_hand_stroke">7dp</dimen>
+    <dimen name="clock_minute_hand_len">40dp</dimen>
+    <dimen name="clock_minute_hand_stroke">5dp</dimen>
+    <dimen name="clock_center_dot">5dp</dimen>
+
+</resources>

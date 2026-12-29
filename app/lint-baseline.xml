@@ -1,0 +1,1454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<issues format="6" by="lint 8.2.2" type="baseline" client="gradle" dependencies="false" name="AGP (8.2.2)" variant="all" version="8.2.2">
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toUpperCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="                    String.valueOf(letter).toUpperCase(), R.dimen.lit_char_big_text);"
+        errorLine2="                                           ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharBankFragment.java"
+            line="316"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toUpperCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="        return upper == null ? null : letterIndex.get(upper.toUpperCase());"
+        errorLine2="                                                            ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/data/EnglishRepository.java"
+            line="230"
+            column="61"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="        return w == null ? null : wordIndex.get(w.toLowerCase());"
+        errorLine2="                                                  ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/data/EnglishRepository.java"
+            line="238"
+            column="51"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="                    o.optString(&quot;lower&quot;, o.getString(&quot;upper&quot;).toLowerCase()),"
+        errorLine2="                                                              ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/data/EnglishRepository.java"
+            line="377"
+            column="63"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="            wordIndex.put(w.word.toLowerCase(), w);"
+        errorLine2="                                 ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/data/EnglishRepository.java"
+            line="407"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="        return sb.toString().toLowerCase();"
+        errorLine2="                             ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/data/LitDataRepository.java"
+            line="532"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="                            &amp;&amp; q.askSpeech.toLowerCase().contains(q.speech.toLowerCase())) {"
+        errorLine2="                                           ~~~~~~~~~~~">
+        <location
+            file="src/debug/java/com/kidsmat/app/P0SelfTest.java"
+            line="859"
+            column="44"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="                            &amp;&amp; q.askSpeech.toLowerCase().contains(q.speech.toLowerCase())) {"
+        errorLine2="                                                                           ~~~~~~~~~~~">
+        <location
+            file="src/debug/java/com/kidsmat/app/P0SelfTest.java"
+            line="859"
+            column="76"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="        PinyinRepository.Unit u = PinyinRepository.get(context).unit(token.toLowerCase());"
+        errorLine2="                                                                           ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/core/tts/pinyin/PinyinPron.java"
+            line="90"
+            column="76"/>
+    </issue>
+
+    <issue
+        id="DefaultLocale"
+        message="Implicitly using the default locale is a common source of bugs: Use `toLowerCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`."
+        errorLine1="            String tag = m.group(1).toLowerCase();"
+        errorLine2="                                    ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/SvgPathView.java"
+            line="63"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        branchTitle.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharAtlasFragment.java"
+            line="140"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        hint.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="             ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharAtlasFragment.java"
+            line="185"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        title.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="              ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharAtlasFragment.java"
+            line="229"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        tip.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharAtlasFragment.java"
+            line="234"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        label.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="              ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharAtlasFragment.java"
+            line="239"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="            title.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharAtlasFragment.java"
+            line="286"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="            empty.setTextAppearance(R.style.TextAppearance_KidsMat_Body);"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharBankFragment.java"
+            line="226"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        hint.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="             ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharBankFragment.java"
+            line="297"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#computeIfAbsent`"
+        errorLine1="        return states.computeIfAbsent(genType, k -> new State()).level;"
+        errorLine2="                      ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/core/engine/DifficultyController.java"
+            line="88"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#computeIfAbsent`"
+        errorLine1="        State state = states.computeIfAbsent(genType, k -> new State());"
+        errorLine2="                             ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/core/engine/DifficultyController.java"
+            line="93"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#computeIfAbsent`"
+        errorLine1="        return states.computeIfAbsent(genType, k -> new State());"
+        errorLine2="                      ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/core/engine/DifficultyController.java"
+            line="99"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        title.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="              ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/EvolutionFragment.java"
+            line="73"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        label.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="              ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/EvolutionFragment.java"
+            line="117"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        zi.setTextAppearance(R.style.TextAppearance_KidsMat_Display);"
+        errorLine2="           ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/EvolutionFragment.java"
+            line="138"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        desc.setTextAppearance(R.style.TextAppearance_KidsMat_Body);"
+        errorLine2="             ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/EvolutionFragment.java"
+            line="158"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        storyTitle.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/EvolutionFragment.java"
+            line="163"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        story.setTextAppearance(R.style.TextAppearance_KidsMat_Body);"
+        errorLine2="              ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/EvolutionFragment.java"
+            line="169"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.content.res.Resources#getColor`"
+        errorLine1="        glyph.setTextColor(getResources().getColor(R.color.kid_blue, null));"
+        errorLine2="                                          ~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/english/LetterGardenFragment.java"
+            line="142"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.content.res.Resources#getColor`"
+        errorLine1="        name.setTextColor(getResources().getColor(R.color.text_body_secondary, null));"
+        errorLine2="                                         ~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/english/LetterGardenFragment.java"
+            line="153"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        titleView.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/common/LevelCardFactory.java"
+            line="68"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#computeIfAbsent`"
+        errorLine1="                byPinyin.computeIfAbsent(ci.pinyin, k -> new ArrayList&lt;>()).add(ci.zi);"
+        errorLine2="                         ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/data/LitDataRepository.java"
+            line="679"
+            column="26"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#computeIfAbsent`"
+        errorLine1="                byInitial.computeIfAbsent(head, k -> new ArrayList&lt;>()).add(c.zi);"
+        errorLine2="                          ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/data/LitDataRepository.java"
+            line="686"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="            empty.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/report/MathReportFragment.java"
+            line="154"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="            hint.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="                 ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/report/MathReportFragment.java"
+            line="161"
+            column="18"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="                tv.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/report/MathReportFragment.java"
+            line="188"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="            mastered.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="                     ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/report/MathReportFragment.java"
+            line="239"
+            column="22"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        note.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="             ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/report/MathReportFragment.java"
+            line="248"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="            tv.setTextAppearance(R.style.TextAppearance_KidsMat_Body);"
+        errorLine2="               ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/report/MathReportFragment.java"
+            line="278"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        tvValue.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="                ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/parent/ParentUi.java"
+            line="35"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        tvLabel.setTextAppearance(R.style.TextAppearance_KidsMat_Caption);"
+        errorLine2="                ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/parent/ParentUi.java"
+            line="44"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        tvTitle.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="                ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/parent/ParentUi.java"
+            line="67"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        tvDesc.setTextAppearance(R.style.TextAppearance_KidsMat_Caption);"
+        errorLine2="               ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/parent/ParentUi.java"
+            line="72"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        tvTitle.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="                ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/parent/ParentUi.java"
+            line="121"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        tvDesc.setTextAppearance(R.style.TextAppearance_KidsMat_Caption);"
+        errorLine2="               ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/parent/ParentUi.java"
+            line="127"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        tv.setTextAppearance(R.style.TextAppearance_KidsMat_SectionTitle);"
+        errorLine2="           ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/parent/ParentUi.java"
+            line="139"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        tv.setTextAppearance(R.style.TextAppearance_KidsMat_BodySecondary);"
+        errorLine2="           ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/parent/ParentUi.java"
+            line="147"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.content.res.Resources#getColor`"
+        errorLine1="        glyph.setTextColor(getResources().getColor(R.color.kid_amber, null));"
+        errorLine2="                                          ~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/pinyin/PinyinMapFragment.java"
+            line="197"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.content.res.Resources#getColor`"
+        errorLine1="        call.setTextColor(getResources().getColor(R.color.text_body_secondary, null));"
+        errorLine2="                                         ~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/pinyin/PinyinMapFragment.java"
+            line="205"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.content.res.Resources#getColor`"
+        errorLine1="        name.setTextColor(getResources().getColor(R.color.text_body_secondary, null));"
+        errorLine2="                                         ~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/pinyin/PinyinToneFragment.java"
+            line="141"
+            column="42"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.content.res.Resources#getColor`"
+        errorLine1="        glyph.setTextColor(getResources().getColor(R.color.kid_teal, null));"
+        errorLine2="                                          ~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/pinyin/PinyinToneFragment.java"
+            line="149"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.content.res.Resources#getColor`"
+        errorLine1="        example.setTextColor(getResources().getColor(R.color.text_body, null));"
+        errorLine2="                                            ~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/pinyin/PinyinToneFragment.java"
+            line="158"
+            column="45"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="            tv.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="               ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/practice/PracticeFragment.java"
+            line="756"
+            column="16"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#computeIfAbsent`"
+        errorLine1="        int[] stat = typeStats.computeIfAbsent(genType, k -> new int[2]);"
+        errorLine2="                               ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/model/ProgressData.java"
+            line="221"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#putIfAbsent`"
+        errorLine1="        weights.putIfAbsent(generator.id(), 1);"
+        errorLine2="                ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/core/engine/QuestionEngine.java"
+            line="108"
+            column="17"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#putIfAbsent`"
+        errorLine1="            weights.putIfAbsent(g.id(), 1);"
+        errorLine2="                    ~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/core/engine/QuestionEngine.java"
+            line="121"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#getOrDefault`"
+        errorLine1="            total += weights.getOrDefault(g.id(), 1);"
+        errorLine2="                             ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/core/engine/QuestionEngine.java"
+            line="247"
+            column="30"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 24 (current min is 21): `java.util.Map#getOrDefault`"
+        errorLine1="            roll -= weights.getOrDefault(g.id(), 1);"
+        errorLine2="                            ~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/core/engine/QuestionEngine.java"
+            line="251"
+            column="29"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="            empty.setTextAppearance(R.style.TextAppearance_KidsMat_Body);"
+        errorLine2="                  ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/SavedCardsFragment.java"
+            line="77"
+            column="19"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="Call requires API level 23 (current min is 21): `android.widget.TextView#setTextAppearance`"
+        errorLine1="        label.setTextAppearance(R.style.TextAppearance_KidsMat_CardTitle);"
+        errorLine2="              ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/SavedCardsFragment.java"
+            line="140"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="NewApi"
+        message="`android:windowLightStatusBar` requires API level 23 (current min is 21)"
+        errorLine1="        &lt;item name=&quot;android:windowLightStatusBar&quot;>false&lt;/item>"
+        errorLine2="              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values-night/styles.xml"
+            line="8"
+            column="15"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="        View dialogView = getLayoutInflater().inflate(R.layout.dialog_tv_guide, null);"
+        errorLine2="                                                                                ~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/home/HomeFragment.java"
+            line="232"
+            column="81"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="        android.view.View practice = inflater.inflate(R.layout.fragment_practice, null);"
+        errorLine2="                                                                                  ~~~~">
+        <location
+            file="src/debug/java/com/kidsmat/app/P0SelfTest.java"
+            line="1996"
+            column="83"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="        android.view.View report = inflater.inflate(R.layout.fragment_math_report, null);"
+        errorLine2="                                                                                   ~~~~">
+        <location
+            file="src/debug/java/com/kidsmat/app/P0SelfTest.java"
+            line="2014"
+            column="84"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="        android.view.View home = inflater.inflate(R.layout.fragment_home, null);"
+        errorLine2="                                                                          ~~~~">
+        <location
+            file="src/debug/java/com/kidsmat/app/P0SelfTest.java"
+            line="2024"
+            column="75"/>
+    </issue>
+
+    <issue
+        id="InflateParams"
+        message="Avoid passing `null` as the view root (needed to resolve layout parameters on the inflated layout&apos;s root element)"
+        errorLine1="        View view = getLayoutInflater().inflate(R.layout.dialog_tv_guide, null);"
+        errorLine2="                                                                          ~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/parent/ParentSettingsFragment.java"
+            line="205"
+            column="75"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel than 2.6.2 is available: 2.7.0"
+        errorLine1="lifecycle = &quot;2.6.2&quot;"
+        errorLine2="            ~~~~~~~">
+        <location
+            file="../gradle/libs.versions.toml"
+            line="14"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="GradleDependency"
+        message="A newer version of androidx.lifecycle:lifecycle-viewmodel-savedstate than 2.6.2 is available: 2.7.0"
+        errorLine1="lifecycle = &quot;2.6.2&quot;"
+        errorLine2="            ~~~~~~~">
+        <location
+            file="../gradle/libs.versions.toml"
+            line="14"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="            if (context.getResources().getIdentifier(key, &quot;raw&quot;, context.getPackageName()) == 0) {"
+        errorLine2="                                       ~~~~~~~~~~~~~">
+        <location
+            file="src/debug/java/com/kidsmat/app/P0SelfTest.java"
+            line="163"
+            column="40"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="                    || context.getResources().getIdentifier(key, &quot;raw&quot;, context.getPackageName()) == 0) {"
+        errorLine2="                                              ~~~~~~~~~~~~~">
+        <location
+            file="src/debug/java/com/kidsmat/app/P0SelfTest.java"
+            line="171"
+            column="47"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="                    if (context.getResources().getIdentifier(key, &quot;raw&quot;,"
+        errorLine2="                                               ~~~~~~~~~~~~~">
+        <location
+            file="src/debug/java/com/kidsmat/app/P0SelfTest.java"
+            line="890"
+            column="48"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        int resId = appCtx.getResources().getIdentifier(rawName, &quot;raw&quot;, appCtx.getPackageName());"
+        errorLine2="                                          ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/core/tts/pinyin/PinyinAudioPlayer.java"
+            line="91"
+            column="43"/>
+    </issue>
+
+    <issue
+        id="DiscouragedApi"
+        message="Use of this function is discouraged because resource reflection makes it harder to perform build optimizations and compile-time verification of code. It is much more efficient to retrieve resources by identifier (e.g. `R.foo.bar`) than by name (e.g. `getIdentifier(&quot;bar&quot;, &quot;foo&quot;, null)`)."
+        errorLine1="        int id = getResources().getIdentifier(key, &quot;raw&quot;, requireContext().getPackageName());"
+        errorLine2="                                ~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/practice/PracticeFragment.java"
+            line="1601"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="MergeRootFrame"
+        message="This `&lt;FrameLayout>` can be replaced with a `&lt;merge>` tag"
+        errorLine1="&lt;FrameLayout xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;"
+        errorLine2="^">
+        <location
+            file="src/main/res/layout/activity_main.xml"
+            line="7"
+            column="1"/>
+    </issue>
+
+    <issue
+        id="DisableBaselineAlignment"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance"
+        errorLine1="    &lt;LinearLayout"
+        errorLine2="     ~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_char_detail.xml"
+            line="100"
+            column="6"/>
+    </issue>
+
+    <issue
+        id="DisableBaselineAlignment"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance"
+        errorLine1="    &lt;LinearLayout"
+        errorLine2="     ~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_math_scenes.xml"
+            line="32"
+            column="6"/>
+    </issue>
+
+    <issue
+        id="InefficientWeight"
+        message="Use a `layout_height` of `0dp` instead of `wrap_content` for better performance"
+        errorLine1="                        android:layout_height=&quot;wrap_content&quot;"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_char_detail.xml"
+            line="256"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="NestedWeights"
+        message="Nested weights are bad for performance"
+        errorLine1="                    android:layout_weight=&quot;1&quot;"
+        errorLine2="                    ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_char_detail.xml"
+            line="167"
+            column="21"/>
+    </issue>
+
+    <issue
+        id="NestedWeights"
+        message="Nested weights are bad for performance"
+        errorLine1="            android:layout_weight=&quot;1&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_char_detail.xml"
+            line="178"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NestedWeights"
+        message="Nested weights are bad for performance"
+        errorLine1="                        android:layout_weight=&quot;0&quot; />"
+        errorLine2="                        ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_char_detail.xml"
+            line="257"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="NestedWeights"
+        message="Nested weights are bad for performance"
+        errorLine1="            android:layout_weight=&quot;1&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_lit_home.xml"
+            line="53"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NestedWeights"
+        message="Nested weights are bad for performance"
+        errorLine1="            android:layout_weight=&quot;1&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_lit_home.xml"
+            line="95"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NestedWeights"
+        message="Nested weights are bad for performance"
+        errorLine1="            android:layout_weight=&quot;1&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_lit_home.xml"
+            line="139"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NestedWeights"
+        message="Nested weights are bad for performance"
+        errorLine1="            android:layout_weight=&quot;1&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_math_home.xml"
+            line="55"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="NestedWeights"
+        message="Nested weights are bad for performance"
+        errorLine1="            android:layout_weight=&quot;1&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_math_home.xml"
+            line="95"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/bg_page` with a theme that also paints a background (inferred theme is `@style/Theme.KidsMat`)"
+        errorLine1="    android:background=&quot;@color/bg_page&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/dialog_lit_word.xml"
+            line="6"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/bg_card` with a theme that also paints a background (inferred theme is `@style/Theme.KidsMat`)"
+        errorLine1="    android:background=&quot;@color/bg_card&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/dialog_parent_confirm.xml"
+            line="5"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/bg_card` with a theme that also paints a background (inferred theme is `@style/Theme.KidsMat`)"
+        errorLine1="    android:background=&quot;@color/bg_card&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/dialog_tv_guide.xml"
+            line="5"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="Overdraw"
+        message="Possible overdraw: Root element paints background `@color/bg_card` with a theme that also paints a background (inferred theme is `@style/Theme.KidsMat`)"
+        errorLine1="    android:background=&quot;@color/bg_card&quot;"
+        errorLine2="    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/dialog_voice_settings.xml"
+            line="10"
+            column="5"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.color.divider` appears to be unused"
+        errorLine1="    &lt;color name=&quot;divider&quot;>#E0E0E0&lt;/color>"
+        errorLine2="           ~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/colors.xml"
+            line="36"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.color.text_on_primary` appears to be unused"
+        errorLine1="    &lt;color name=&quot;text_on_primary&quot;>@color/on_primary&lt;/color>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/colors.xml"
+            line="48"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.color.bg_card_elevated` appears to be unused"
+        errorLine1="    &lt;color name=&quot;bg_card_elevated&quot;>@color/surface_variant&lt;/color>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/colors.xml"
+            line="53"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.color.state_error` appears to be unused"
+        errorLine1="    &lt;color name=&quot;state_error&quot;>@color/error&lt;/color>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/colors.xml"
+            line="57"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.spacing_page_horizontal` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;spacing_page_horizontal&quot;>@dimen/spacing_xl&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="19"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.spacing_page_top` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;spacing_page_top&quot;>@dimen/spacing_xl&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="20"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.spacing_card_padding` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;spacing_card_padding&quot;>@dimen/spacing_xl&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="21"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.spacing_card_gap` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;spacing_card_gap&quot;>@dimen/spacing_lg&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="22"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.text_size_emoji` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;text_size_emoji&quot;>48sp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="37"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.radius_none` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;radius_none&quot;>0dp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="66"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.radius_small` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;radius_small&quot;>8dp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="67"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.elevation_none` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;elevation_none&quot;>0dp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="75"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.elevation_card` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;elevation_card&quot;>1dp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="76"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.stroke_none` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;stroke_none&quot;>0dp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="82"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.stroke_thin` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;stroke_thin&quot;>0.5dp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="83"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.integer.duration_normal` appears to be unused"
+        errorLine1="    &lt;integer name=&quot;duration_normal&quot;>300&lt;/integer>"
+        errorLine2="             ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="90"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.integer.duration_slow` appears to be unused"
+        errorLine1="    &lt;integer name=&quot;duration_slow&quot;>500&lt;/integer>"
+        errorLine2="             ~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="91"
+            column="14"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.tv_poster_width` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;tv_poster_width&quot;>160dp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="106"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.tv_poster_height` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;tv_poster_height&quot;>90dp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="107"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.dimen.lit_option_text` appears to be unused"
+        errorLine1="    &lt;dimen name=&quot;lit_option_text&quot;>22sp&lt;/dimen>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/dimens.xml"
+            line="120"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.string.type_mixed` appears to be unused"
+        errorLine1="    &lt;string name=&quot;type_mixed&quot;>随机混合&lt;/string>"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/strings.xml"
+            line="103"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.style.ShapeAppearance_KidsMat_Small` appears to be unused"
+        errorLine1="    &lt;style name=&quot;ShapeAppearance.KidsMat.Small&quot; parent=&quot;&quot;>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/styles.xml"
+            line="41"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.style.ShapeAppearance_KidsMat_Medium` appears to be unused"
+        errorLine1="    &lt;style name=&quot;ShapeAppearance.KidsMat.Medium&quot; parent=&quot;&quot;>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/styles.xml"
+            line="46"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.style.ShapeAppearance_KidsMat_Large` appears to be unused"
+        errorLine1="    &lt;style name=&quot;ShapeAppearance.KidsMat.Large&quot; parent=&quot;&quot;>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/styles.xml"
+            line="51"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.style.ShapeAppearance_KidsMat_Pill` appears to be unused"
+        errorLine1="    &lt;style name=&quot;ShapeAppearance.KidsMat.Pill&quot; parent=&quot;&quot;>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/styles.xml"
+            line="56"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.style.Widget_KidsMat_Card` appears to be unused"
+        errorLine1="    &lt;style name=&quot;Widget.KidsMat.Card&quot; parent=&quot;Widget.Material3.CardView.Elevated&quot;>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/styles.xml"
+            line="105"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="UnusedResources"
+        message="The resource `R.style.Widget_KidsMat_TextInput` appears to be unused"
+        errorLine1="    &lt;style name=&quot;Widget.KidsMat.TextInput&quot; parent=&quot;Widget.Material3.TextInputLayout.OutlinedBox&quot;>"
+        errorLine2="           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/values/styles.xml"
+            line="173"
+            column="12"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-hdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-mdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xxhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconLauncherShape"
+        message="Launcher icon used as round icon did not have a circular shape">
+        <location
+            file="src/main/res/mipmap-xxxhdpi/ic_launcher.png"/>
+    </issue>
+
+    <issue
+        id="IconMissingDensityFolder"
+        message="Missing density variation folders in `src\main\res`: drawable-hdpi, drawable-mdpi, drawable-xxhdpi">
+        <location
+            file="src/main/res"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        title.setText(family.root + &quot; &quot; + family.pinyin + &quot; · &quot; + family.name);"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharAtlasFragment.java"
+            line="228"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="            title.setText(r.label + &quot; · &quot; + r.note);"
+        errorLine2="                          ~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharAtlasFragment.java"
+            line="285"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        pageLabel.setText(head + (totalPages &lt;= 1"
+        errorLine2="                          ^">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/CharBankFragment.java"
+            line="194"
+            column="27"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        zi.setText(e.zi + &quot;  &quot; + e.pinyin);"
+        errorLine2="                   ~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/literacy/EvolutionFragment.java"
+            line="137"
+            column="20"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        glyph.setText(letter.upper + letter.lower);"
+        errorLine2="                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/english/LetterGardenFragment.java"
+            line="139"
+            column="23"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        binding.tvBigLetter.setText(letter.upper + letter.lower);"
+        errorLine2="                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/english/LetterGardenFragment.java"
+            line="171"
+            column="37"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        binding.tvWord.setText(letter.emoji + &quot;  &quot; + letter.word);"
+        errorLine2="                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/english/LetterGardenFragment.java"
+            line="172"
+            column="32"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        binding.btnName.setText(getString(R.string.english_letter_name) + &quot; &quot; + letter.nameIpa);"
+        errorLine2="                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/english/LetterGardenFragment.java"
+            line="173"
+            column="33"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        binding.btnSound.setText(getString(R.string.english_letter_sound) + &quot; &quot; + letter.soundIpa);"
+        errorLine2="                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/english/LetterGardenFragment.java"
+            line="174"
+            column="34"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        binding.tvExample.setText(&quot;像「&quot; + zi + &quot;」&quot;);"
+        errorLine2="                                  ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/pinyin/PinyinBlendFragment.java"
+            line="135"
+            column="35"/>
+    </issue>
+
+    <issue
+        id="SetTextI18n"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders."
+        errorLine1="        example.setText(&quot;像「&quot; + zi + &quot;」&quot;);"
+        errorLine2="                        ~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/java/com/kidsmat/app/ui/pinyin/PinyinToneFragment.java"
+            line="156"
+            column="25"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;Aa&quot;, should use `@string` resource"
+        errorLine1="            android:text=&quot;Aa&quot;"
+        errorLine2="            ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_letter_garden.xml"
+            line="69"
+            column="13"/>
+    </issue>
+
+    <issue
+        id="HardcodedText"
+        message="Hardcoded string &quot;🏆&quot;, should use `@string` resource"
+        errorLine1="                android:text=&quot;🏆&quot;"
+        errorLine2="                ~~~~~~~~~~~~~~~~~">
+        <location
+            file="src/main/res/layout/fragment_practice.xml"
+            line="175"
+            column="17"/>
+    </issue>
+
+</issues>

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  首页：2×2 四学科入口（数学乐园 / 识字花园 / 拼音城堡 / 英语小屋）+ 右上角家长胶囊 + 遥控器指南。
+  四张卡改 2×2 而不是横排四列：横排时每卡只占 1/4 宽，中文描述必然折行，
+  且卡片高度被描述行数撑不一致；2×2 每卡占半宽，同行两卡 match_parent 天然等高。
+  入口卡统一走 EntryCardView（P5 抽取），本文件只负责排版与遥控器焦点链：
+  家长胶囊 ↔ 第一行、网格 ↔ 底部指南按钮，四个方向都不留死胡同。
+-->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_kid_page"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:paddingStart="@dimen/tv_overscan_horizontal"
+    android:paddingTop="@dimen/tv_overscan_vertical"
+    android:paddingEnd="@dimen/tv_overscan_horizontal"
+    android:paddingBottom="@dimen/tv_overscan_vertical">
+
+    <!-- 顶部标题区 -->
+    <TextView
+        android:id="@+id/tv_greeting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/home_greeting"
+        android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!--
+      家长中心：右上角小胶囊。
+      四学科占满 2×2 网格后，家长入口不再占一格。两种进入方式：
+      长按（家长快捷路径，遥控器上「按住不放」对 4~6 岁孩子不是自然动作）；
+      单击（弹确认框，默认焦点落在「返回」，也是读屏/鼠标用户唯一能走的路）。
+    -->
+    <TextView
+        android:id="@+id/btn_parent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/tv_focus_selector"
+        android:clickable="true"
+        android:focusable="true"
+        android:longClickable="true"
+        android:nextFocusDown="@id/card_math"
+        android:paddingStart="@dimen/spacing_lg"
+        android:paddingTop="@dimen/spacing_sm"
+        android:paddingEnd="@dimen/spacing_lg"
+        android:paddingBottom="@dimen/spacing_sm"
+        android:stateListAnimator="@animator/tv_focus_scale"
+        android:text="@string/home_parent_entry"
+        android:textAppearance="@style/TextAppearance.KidsMat.Caption"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:text="@string/app_name"
+        android:textColor="@color/primary"
+        android:textAppearance="@style/TextAppearance.KidsMat.Display"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_greeting" />
+
+    <TextView
+        android:id="@+id/tv_subtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:text="@string/home_subtitle"
+        android:textAppearance="@style/TextAppearance.KidsMat.Body"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_title" />
+
+    <!-- 2×2 入口网格 -->
+    <LinearLayout
+        android:id="@+id/card_grid"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_subtitle">
+
+        <!-- 第一行：数学 + 识字 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="horizontal">
+
+            <com.kidsmat.app.ui.common.EntryCardView
+                android:id="@+id/card_math"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="@dimen/spacing_lg"
+                android:layout_weight="1"
+                android:nextFocusDown="@id/card_pinyin"
+                android:nextFocusRight="@id/card_literacy"
+                android:nextFocusUp="@id/btn_parent"
+                app:entryBadge="@drawable/badge_orange"
+                app:entryDesc="@string/entry_math_desc"
+                app:entryEmoji="🧮"
+                app:entryTitle="@string/entry_math_title"
+                app:entryTitleColor="@color/kid_orange" />
+
+            <com.kidsmat.app.ui.common.EntryCardView
+                android:id="@+id/card_literacy"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="@dimen/spacing_lg"
+                android:layout_weight="1"
+                android:nextFocusDown="@id/card_english"
+                android:nextFocusLeft="@id/card_math"
+                android:nextFocusUp="@id/btn_parent"
+                app:entryBadge="@drawable/badge_green"
+                app:entryDesc="@string/entry_literacy_desc"
+                app:entryEmoji="📚"
+                app:entryTitle="@string/entry_literacy_title"
+                app:entryTitleColor="@color/kid_green" />
+        </LinearLayout>
+
+        <!-- 第二行：拼音 + 英语 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="horizontal">
+
+            <com.kidsmat.app.ui.common.EntryCardView
+                android:id="@+id/card_pinyin"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="@dimen/spacing_lg"
+                android:layout_weight="1"
+                android:nextFocusDown="@id/btn_guide"
+                android:nextFocusRight="@id/card_english"
+                android:nextFocusUp="@id/card_math"
+                app:entryBadge="@drawable/badge_blue"
+                app:entryDesc="@string/entry_pinyin_desc"
+                app:entryEmoji="🔤"
+                app:entryTitle="@string/entry_pinyin_title"
+                app:entryTitleColor="@color/kid_blue" />
+
+            <com.kidsmat.app.ui.common.EntryCardView
+                android:id="@+id/card_english"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="@dimen/spacing_lg"
+                android:layout_weight="1"
+                android:nextFocusDown="@id/btn_guide"
+                android:nextFocusLeft="@id/card_pinyin"
+                android:nextFocusUp="@id/card_literacy"
+                app:entryBadge="@drawable/badge_purple"
+                app:entryDesc="@string/entry_english_desc"
+                app:entryEmoji="🔠"
+                app:entryTitle="@string/entry_english_title"
+                app:entryTitleColor="@color/kid_purple" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- 底部：指南按钮 + 操作提示同一行，2×2 网格占高后垂直方向只剩这点空间 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:id="@+id/btn_guide"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/tv_focus_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:nextFocusUp="@id/card_pinyin"
+            android:paddingStart="@dimen/spacing_xl"
+            android:paddingTop="@dimen/spacing_sm"
+            android:paddingEnd="@dimen/spacing_xl"
+            android:paddingBottom="@dimen/spacing_sm"
+            android:stateListAnimator="@animator/tv_focus_scale"
+            android:text="@string/tv_action_2"
+            android:textAppearance="@style/TextAppearance.KidsMat.BodySecondary" />
+
+        <TextView
+            android:id="@+id/tv_hint"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_xl"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:text="@string/tv_hint"
+            android:textAppearance="@style/TextAppearance.KidsMat.Caption" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

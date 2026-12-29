@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================================================================ -->
+    <!-- 平板档尺寸 (smallestWidth >= 600dp)                                -->
+    <!-- 介于手机与电视之间：观看距离约 30~40cm，字号/间距适度放大           -->
+    <!-- 尺寸令牌走 sw 维度统一分档；TV 行为令牌（overscan/focus 等）       -->
+    <!-- 由 values-television 提供，本档不覆盖                              -->
+    <!-- ================================================================ -->
+
+    <!-- 间距令牌：约手机 1.4 倍 -->
+    <dimen name="spacing_xs">3dp</dimen>
+    <dimen name="spacing_sm">6dp</dimen>
+    <dimen name="spacing_md">10dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">22dp</dimen>
+    <dimen name="spacing_xxl">32dp</dimen>
+    <dimen name="spacing_xxxl">44dp</dimen>
+    <dimen name="spacing_huge">64dp</dimen>
+
+    <!-- 排版令牌 -->
+    <dimen name="text_size_caption">13sp</dimen>
+    <dimen name="text_size_tag">11sp</dimen>
+    <dimen name="text_size_hint_skip">13sp</dimen>
+    <dimen name="text_size_body_sm">15sp</dimen>
+    <dimen name="text_size_body">17sp</dimen>
+    <dimen name="text_size_title_card">18sp</dimen>
+    <dimen name="text_size_title">20sp</dimen>
+    <dimen name="text_size_headline">26sp</dimen>
+    <dimen name="text_size_display">36sp</dimen>
+    <dimen name="text_size_emoji">60sp</dimen>
+
+    <!-- 学科网格专用字号（平板档：观看距离 30~40cm，比手机大一档） -->
+    <dimen name="text_size_letter_glyph">22sp</dimen>
+    <dimen name="text_size_pron">13sp</dimen>
+    <dimen name="text_size_pinyin_glyph">24sp</dimen>
+    <dimen name="text_size_pinyin_chip">24sp</dimen>
+    <dimen name="text_size_word_en">18sp</dimen>
+    <dimen name="text_size_word_zh">14sp</dimen>
+
+    <!-- 字母乐园格子高度 -->
+    <dimen name="text_size_pinyin_tone_glyph">30sp</dimen>
+    <dimen name="letter_cell_min_height">72dp</dimen>
+
+    <!-- 圆角 -->
+    <dimen name="radius_small">10dp</dimen>
+    <dimen name="radius_medium">14dp</dimen>
+    <dimen name="radius_large">20dp</dimen>
+    <dimen name="radius_xlarge">28dp</dimen>
+
+    <!-- 描边 -->
+    <dimen name="stroke_thin">1dp</dimen>
+    <dimen name="stroke_normal">1.5dp</dimen>
+
+    <!-- 儿童入口卡彩色徽章 -->
+    <dimen name="kid_badge_size">72dp</dimen>
+    <dimen name="kid_badge_emoji">33sp</dimen>
+
+    <!-- 识字域专用字号 -->
+    <dimen name="lit_tab_text">18sp</dimen>
+    <dimen name="lit_char_text">24sp</dimen>
+    <dimen name="lit_char_big_text">26sp</dimen>
+    <dimen name="lit_petal_text">28sp</dimen>
+    <dimen name="lit_option_text">26sp</dimen>
+    <dimen name="lit_action_text">18sp</dimen>
+    <dimen name="lit_speak_text">16sp</dimen>
+    <dimen name="lit_evo_now_text">44sp</dimen>
+    <dimen name="lit_dialog_zi_text">52sp</dimen>
+
+</resources>

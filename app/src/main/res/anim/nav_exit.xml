@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  离开的页面：淡出到 0.7 再移除，200ms。
+  不淡到全透明是故意的——下层页面同时在淡入，两层都淡到底会出现一帧「全空」，
+  电视上就是明显的黑闪。留 0.7 让两层始终有叠加。
+-->
+<alpha xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="200"
+    android:fromAlpha="1.0"
+    android:interpolator="@android:interpolator/accelerate_quad"
+    android:toAlpha="0.7" />

@@ -1,0 +1,722 @@
+[
+  {
+    "word": "cat",
+    "ipa": "/kæt/",
+    "zh": "猫",
+    "emoji": "🐱",
+    "theme": "animal",
+    "family": "-at",
+    "level": 3
+  },
+  {
+    "word": "dog",
+    "ipa": "/dɒg/",
+    "zh": "狗",
+    "emoji": "🐶",
+    "theme": "animal",
+    "family": "-og",
+    "level": 3
+  },
+  {
+    "word": "pig",
+    "ipa": "/pɪg/",
+    "zh": "猪",
+    "emoji": "🐷",
+    "theme": "animal",
+    "family": "-ig",
+    "level": 3
+  },
+  {
+    "word": "duck",
+    "ipa": "/dʌk/",
+    "zh": "鸭子",
+    "emoji": "🦆",
+    "theme": "animal",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "bird",
+    "ipa": "/bɜːd/",
+    "zh": "鸟",
+    "emoji": "🐦",
+    "theme": "animal",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "fish",
+    "ipa": "/fɪʃ/",
+    "zh": "鱼",
+    "emoji": "🐟",
+    "theme": "animal",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "rabbit",
+    "ipa": "/ˈræbɪt/",
+    "zh": "兔子",
+    "emoji": "🐰",
+    "theme": "animal",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "bear",
+    "ipa": "/beə/",
+    "zh": "熊",
+    "emoji": "🐻",
+    "theme": "animal",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "tiger",
+    "ipa": "/ˈtaɪgə/",
+    "zh": "老虎",
+    "emoji": "🐯",
+    "theme": "animal",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "monkey",
+    "ipa": "/ˈmʌŋki/",
+    "zh": "猴子",
+    "emoji": "🐵",
+    "theme": "animal",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "apple",
+    "ipa": "/ˈæpl/",
+    "zh": "苹果",
+    "emoji": "🍎",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "banana",
+    "ipa": "/bəˈnɑːnə/",
+    "zh": "香蕉",
+    "emoji": "🍌",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "orange",
+    "ipa": "/ˈɒrɪndʒ/",
+    "zh": "橘子",
+    "emoji": "🍊",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "pear",
+    "ipa": "/peə/",
+    "zh": "梨",
+    "emoji": "🍐",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "grape",
+    "ipa": "/greɪp/",
+    "zh": "葡萄",
+    "emoji": "🍇",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "peach",
+    "ipa": "/piːtʃ/",
+    "zh": "桃子",
+    "emoji": "🍑",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "lemon",
+    "ipa": "/ˈlemən/",
+    "zh": "柠檬",
+    "emoji": "🍋",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "mango",
+    "ipa": "/ˈmæŋgəʊ/",
+    "zh": "芒果",
+    "emoji": "🥭",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "strawberry",
+    "ipa": "/ˈstrɔːbəri/",
+    "zh": "草莓",
+    "emoji": "🍓",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "watermelon",
+    "ipa": "/ˈwɔːtəmelən/",
+    "zh": "西瓜",
+    "emoji": "🍉",
+    "theme": "fruit",
+    "family": null,
+    "level": 4
+  },
+  {
+    "word": "red",
+    "ipa": "/red/",
+    "zh": "红色",
+    "emoji": "🔴",
+    "theme": "color",
+    "family": "-ed",
+    "level": 3
+  },
+  {
+    "word": "yellow",
+    "ipa": "/ˈjeləʊ/",
+    "zh": "黄色",
+    "emoji": "💛",
+    "theme": "color",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "blue",
+    "ipa": "/bluː/",
+    "zh": "蓝色",
+    "emoji": "🔵",
+    "theme": "color",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "green",
+    "ipa": "/griːn/",
+    "zh": "绿色",
+    "emoji": "🟢",
+    "theme": "color",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "black",
+    "ipa": "/blæk/",
+    "zh": "黑色",
+    "emoji": "⚫",
+    "theme": "color",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "white",
+    "ipa": "/waɪt/",
+    "zh": "白色",
+    "emoji": "⚪",
+    "theme": "color",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "pink",
+    "ipa": "/pɪŋk/",
+    "zh": "粉色",
+    "emoji": "🩷",
+    "theme": "color",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "purple",
+    "ipa": "/ˈpɜːpl/",
+    "zh": "紫色",
+    "emoji": "🟣",
+    "theme": "color",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "brown",
+    "ipa": "/braʊn/",
+    "zh": "棕色",
+    "emoji": "🟤",
+    "theme": "color",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "gray",
+    "ipa": "/greɪ/",
+    "zh": "灰色",
+    "emoji": "🩶",
+    "theme": "color",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "one",
+    "ipa": "/wʌn/",
+    "zh": "一",
+    "emoji": "1️⃣",
+    "theme": "number",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "two",
+    "ipa": "/tuː/",
+    "zh": "二",
+    "emoji": "2️⃣",
+    "theme": "number",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "three",
+    "ipa": "/θriː/",
+    "zh": "三",
+    "emoji": "3️⃣",
+    "theme": "number",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "four",
+    "ipa": "/fɔː/",
+    "zh": "四",
+    "emoji": "4️⃣",
+    "theme": "number",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "five",
+    "ipa": "/faɪv/",
+    "zh": "五",
+    "emoji": "5️⃣",
+    "theme": "number",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "six",
+    "ipa": "/sɪks/",
+    "zh": "六",
+    "emoji": "6️⃣",
+    "theme": "number",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "seven",
+    "ipa": "/ˈsevn/",
+    "zh": "七",
+    "emoji": "7️⃣",
+    "theme": "number",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "eight",
+    "ipa": "/eɪt/",
+    "zh": "八",
+    "emoji": "8️⃣",
+    "theme": "number",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "nine",
+    "ipa": "/naɪn/",
+    "zh": "九",
+    "emoji": "9️⃣",
+    "theme": "number",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "ten",
+    "ipa": "/ten/",
+    "zh": "十",
+    "emoji": "🔟",
+    "theme": "number",
+    "family": "-en",
+    "level": 3
+  },
+  {
+    "word": "head",
+    "ipa": "/hed/",
+    "zh": "头",
+    "emoji": "🧠",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "eye",
+    "ipa": "/aɪ/",
+    "zh": "眼睛",
+    "emoji": "👁",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "ear",
+    "ipa": "/ɪə/",
+    "zh": "耳朵",
+    "emoji": "👂",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "nose",
+    "ipa": "/nəʊz/",
+    "zh": "鼻子",
+    "emoji": "👃",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "mouth",
+    "ipa": "/maʊθ/",
+    "zh": "嘴巴",
+    "emoji": "👄",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "hand",
+    "ipa": "/hænd/",
+    "zh": "手",
+    "emoji": "✋",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "foot",
+    "ipa": "/fʊt/",
+    "zh": "脚",
+    "emoji": "🦶",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "leg",
+    "ipa": "/leg/",
+    "zh": "腿",
+    "emoji": "🦵",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "arm",
+    "ipa": "/ɑːm/",
+    "zh": "胳膊",
+    "emoji": "💪",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "hair",
+    "ipa": "/heə/",
+    "zh": "头发",
+    "emoji": "💇",
+    "theme": "body",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "dad",
+    "ipa": "/dæd/",
+    "zh": "爸爸",
+    "emoji": "👨",
+    "theme": "family",
+    "family": "-ad",
+    "level": 3
+  },
+  {
+    "word": "mom",
+    "ipa": "/mɒm/",
+    "zh": "妈妈",
+    "emoji": "👩",
+    "theme": "family",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "brother",
+    "ipa": "/ˈbrʌðə/",
+    "zh": "哥哥",
+    "emoji": "👦",
+    "theme": "family",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "sister",
+    "ipa": "/ˈsɪstə/",
+    "zh": "姐姐",
+    "emoji": "👧",
+    "theme": "family",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "baby",
+    "ipa": "/ˈbeɪbi/",
+    "zh": "宝宝",
+    "emoji": "👶",
+    "theme": "family",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "grandpa",
+    "ipa": "/ˈgrænpɑː/",
+    "zh": "爷爷",
+    "emoji": "👴",
+    "theme": "family",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "grandma",
+    "ipa": "/ˈgrænmɑː/",
+    "zh": "奶奶",
+    "emoji": "👵",
+    "theme": "family",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "home",
+    "ipa": "/həʊm/",
+    "zh": "家",
+    "emoji": "🏠",
+    "theme": "family",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "friend",
+    "ipa": "/frend/",
+    "zh": "朋友",
+    "emoji": "🤝",
+    "theme": "family",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "family",
+    "ipa": "/ˈfæməli/",
+    "zh": "家庭",
+    "emoji": "👨‍👩‍👧",
+    "theme": "family",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "car",
+    "ipa": "/kɑː/",
+    "zh": "汽车",
+    "emoji": "🚗",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "bus",
+    "ipa": "/bʌs/",
+    "zh": "公交车",
+    "emoji": "🚌",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "bike",
+    "ipa": "/baɪk/",
+    "zh": "自行车",
+    "emoji": "🚲",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "train",
+    "ipa": "/treɪn/",
+    "zh": "火车",
+    "emoji": "🚂",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "plane",
+    "ipa": "/pleɪn/",
+    "zh": "飞机",
+    "emoji": "✈️",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "boat",
+    "ipa": "/bəʊt/",
+    "zh": "小船",
+    "emoji": "⛵",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "ship",
+    "ipa": "/ʃɪp/",
+    "zh": "轮船",
+    "emoji": "🚢",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "taxi",
+    "ipa": "/ˈtæksi/",
+    "zh": "出租车",
+    "emoji": "🚕",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "truck",
+    "ipa": "/trʌk/",
+    "zh": "卡车",
+    "emoji": "🚚",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "subway",
+    "ipa": "/ˈsʌbweɪ/",
+    "zh": "地铁",
+    "emoji": "🚇",
+    "theme": "vehicle",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "sun",
+    "ipa": "/sʌn/",
+    "zh": "太阳",
+    "emoji": "☀️",
+    "theme": "weather",
+    "family": "-un",
+    "level": 3
+  },
+  {
+    "word": "rain",
+    "ipa": "/reɪn/",
+    "zh": "下雨",
+    "emoji": "🌧",
+    "theme": "weather",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "cloud",
+    "ipa": "/klaʊd/",
+    "zh": "云",
+    "emoji": "☁️",
+    "theme": "weather",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "snow",
+    "ipa": "/snəʊ/",
+    "zh": "雪",
+    "emoji": "❄️",
+    "theme": "weather",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "wind",
+    "ipa": "/wɪnd/",
+    "zh": "风",
+    "emoji": "🌬",
+    "theme": "weather",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "hot",
+    "ipa": "/hɒt/",
+    "zh": "热",
+    "emoji": "🔥",
+    "theme": "weather",
+    "family": "-ot",
+    "level": 3
+  },
+  {
+    "word": "cold",
+    "ipa": "/kəʊld/",
+    "zh": "冷",
+    "emoji": "🧊",
+    "theme": "weather",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "warm",
+    "ipa": "/wɔːm/",
+    "zh": "暖和",
+    "emoji": "🌤",
+    "theme": "weather",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "cool",
+    "ipa": "/kuːl/",
+    "zh": "凉爽",
+    "emoji": "🍃",
+    "theme": "weather",
+    "family": null,
+    "level": 5
+  },
+  {
+    "word": "star",
+    "ipa": "/stɑː/",
+    "zh": "星星",
+    "emoji": "⭐",
+    "theme": "weather",
+    "family": null,
+    "level": 5
+  }
+]

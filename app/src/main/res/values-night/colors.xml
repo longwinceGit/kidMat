@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调：浅蓝（暗色背景适配） -->
+    <color name="primary">#90CAF9</color>
+    <color name="on_primary">#003258</color>
+    <color name="primary_container">#00497D</color>
+    <color name="on_primary_container">#D1E4FF</color>
+
+    <!-- 辅色：浅蓝灰 -->
+    <color name="secondary">#B0BEC5</color>
+    <color name="on_secondary">#1C313A</color>
+    <color name="secondary_container">#37474F</color>
+    <color name="on_secondary_container">#CFD8DC</color>
+
+    <!-- 强调色：浅琥珀 -->
+    <color name="tertiary">#FFB74D</color>
+    <color name="on_tertiary">#462A00</color>
+    <color name="tertiary_container">#643E00</color>
+    <color name="on_tertiary_container">#FFDCC2</color>
+
+    <!-- 表面/背景：暗色 -->
+    <color name="surface">#1C1B1A</color>
+    <color name="on_surface">#E6E1DD</color>
+    <color name="surface_variant">#2C2C2C</color>
+    <color name="on_surface_variant">#C4C6D0</color>
+
+    <color name="background">#121212</color>
+    <color name="on_background">#E6E1DD</color>
+
+    <color name="error">#FF6B6B</color>
+    <color name="on_error">#1C1B1A</color>
+
+    <color name="outline">#8D8D8D</color>
+    <color name="outline_variant">#49454E</color>
+
+    <color name="divider">#2C2C2C</color>
+
+    <!-- 状态语义色 -->
+    <color name="state_success">#66BB6A</color>
+    <color name="state_error">#FF6B6B</color>
+
+    <!-- ================================================================ -->
+    <!-- 答题反馈容器色（暗色版）                                          -->
+    <!-- 浅色档的 #C8E6C9/#FFDAD6 在暗色下会变成一块刺眼的亮斑，           -->
+    <!-- 且与浅色正文（on_surface #E6E1DD）对比度极低，等于看不见字。      -->
+    <!-- 暗色改「深容器 + 亮描边」：填充压到 20% 亮度，描边用亮态语义色。  -->
+    <!-- 对比度：on_surface #E6E1DD on #1E3B22 ≈ 10.9:1                    -->
+    <!--         on_surface #E6E1DD on #4A2320 ≈ 9.8:1                     -->
+    <!-- ================================================================ -->
+    <color name="success_container">#1E3B22</color>
+    <color name="error_container">#4A2320</color>
+
+    <!-- ================================================================ -->
+    <!-- 儿童童趣色板（暗色版）                                            -->
+    <!-- 徽章底改深容器、标题强调色改亮色：浅马卡龙底在暗色下会整片发光，  -->
+    <!-- 而 #E64A19 这类原色压在 #1C1B1A 上对比度只有 3.3:1，不够读。      -->
+    <!-- ================================================================ -->
+    <color name="kid_orange_container">#4A2312</color>
+    <color name="kid_orange">#FFB59B</color>
+    <color name="kid_green_container">#1B3A20</color>
+    <color name="kid_green">#8FD69A</color>
+    <color name="kid_purple_container">#2E2545</color>
+    <color name="kid_purple">#C9B8F0</color>
+    <color name="kid_blue_container">#17334F</color>
+    <color name="kid_blue">#9DC8FF</color>
+    <color name="kid_amber_container">#42340A</color>
+    <color name="kid_amber">#F2CE6B</color>
+    <color name="kid_pink_container">#46202F</color>
+    <color name="kid_pink">#FFB0C9</color>
+    <color name="kid_teal_container">#123B37</color>
+    <color name="kid_teal">#7FD8CB</color>
+
+    <!-- 分合树未知位：淡黄底 + 橙边在暗色下过亮，压成深琥珀底 -->
+    <color name="compose_unknown_container">#3E3212</color>
+    <color name="compose_unknown_text">#FFD98A</color>
+
+    <!-- 结算页已获得星：暗色下金色要提亮一档才不显脏 -->
+    <color name="summary_star_on">#FFC857</color>
+
+    <!-- 报告数据表卡片底（bg_report_card 走 ?attr/colorSurface，此处无需定义） -->
+</resources>

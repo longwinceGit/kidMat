@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  MainActivity 布局：NavHost 宿主 + 全局加载/错误遮罩。
+  遮罩写在 NavHost 之后（即叠在上面），由 StateOverlay 控制显示时机；
+  沉浸式全屏与 TV 焦点导航仍由 Activity 统一处理，页面内容全部交给 Fragment。
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/nav_host"
+        android:name="androidx.navigation.fragment.NavHostFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/nav_graph" />
+
+    <com.kidsmat.app.core.ui.StateOverlay
+        android:id="@+id/state_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</FrameLayout>

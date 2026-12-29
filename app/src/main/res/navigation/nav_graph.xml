@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  全局导航图。
+  首页双入口：数学乐园（P2 完整）/ 识字花园（P3 替换占位）/ 家长中心（P4）。
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.kidsmat.app.ui.home.HomeFragment"
+        android:label="首页">
+        <action
+            android:id="@+id/action_home_to_math"
+            app:destination="@id/mathHomeFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_home_to_literacy"
+            app:destination="@id/literacyHomeFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_home_to_pinyin"
+            app:destination="@id/pinyinHomeFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_home_to_english"
+            app:destination="@id/englishHomeFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_home_to_parent"
+            app:destination="@id/parentFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+    </fragment>
+
+    <!-- 拼音域（P1） -->
+    <fragment
+        android:id="@+id/pinyinHomeFragment"
+        android:name="com.kidsmat.app.ui.pinyin.PinyinHomeFragment"
+        android:label="拼音城堡">
+        <action
+            android:id="@+id/action_pinyin_to_map"
+            app:destination="@id/pinyinMapFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_pinyin_to_blend"
+            app:destination="@id/pinyinBlendFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_pinyin_to_tone"
+            app:destination="@id/pinyinToneFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_pinyin_to_level"
+            app:destination="@id/langLevelMapFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit">
+            <argument
+                android:name="subject"
+                android:defaultValue="pinyin"
+                app:argType="string" />
+        </action>
+    </fragment>
+
+    <fragment
+        android:id="@+id/pinyinMapFragment"
+        android:name="com.kidsmat.app.ui.pinyin.PinyinMapFragment"
+        android:label="拼音地图" />
+
+    <fragment
+        android:id="@+id/pinyinBlendFragment"
+        android:name="com.kidsmat.app.ui.pinyin.PinyinBlendFragment"
+        android:label="拼读工厂" />
+
+    <fragment
+        android:id="@+id/pinyinToneFragment"
+        android:name="com.kidsmat.app.ui.pinyin.PinyinToneFragment"
+        android:label="声调舞台" />
+
+    <!-- 英语域（P2） -->
+    <fragment
+        android:id="@+id/englishHomeFragment"
+        android:name="com.kidsmat.app.ui.english.EnglishHomeFragment"
+        android:label="英语小屋">
+        <action
+            android:id="@+id/action_english_to_letter"
+            app:destination="@id/letterGardenFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_english_to_word"
+            app:destination="@id/wordHouseFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_english_to_level"
+            app:destination="@id/langLevelMapFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit">
+            <argument
+                android:name="subject"
+                android:defaultValue="english"
+                app:argType="string" />
+        </action>
+        <action
+            android:id="@+id/action_english_to_quiz"
+            app:destination="@id/practiceFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/letterGardenFragment"
+        android:name="com.kidsmat.app.ui.english.LetterGardenFragment"
+        android:label="字母乐园" />
+
+    <fragment
+        android:id="@+id/wordHouseFragment"
+        android:name="com.kidsmat.app.ui.english.WordHouseFragment"
+        android:label="单词小屋" />
+
+    <!-- 数学域（P2） -->
+    <fragment
+        android:id="@+id/mathHomeFragment"
+        android:name="com.kidsmat.app.ui.math.MathHomeFragment"
+        android:label="数学乐园">
+        <action
+            android:id="@+id/action_math_to_practice"
+            app:destination="@id/typeSelectFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_math_to_level"
+            app:destination="@id/levelMapFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_math_to_scene"
+            app:destination="@id/mathScenesFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+    </fragment>
+
+    <!-- 每日练习：先选题型再专项训练（P2+） -->
+    <fragment
+        android:id="@+id/typeSelectFragment"
+        android:name="com.kidsmat.app.ui.math.TypeSelectFragment"
+        android:label="选择题型" />
+
+    <fragment
+        android:id="@+id/practiceFragment"
+        android:name="com.kidsmat.app.ui.practice.PracticeFragment"
+        android:label="练习" />
+
+    <!-- 拼音 / 英语共用的闯关地图，subject 参数区分学科 -->
+    <fragment
+        android:id="@+id/langLevelMapFragment"
+        android:name="com.kidsmat.app.ui.map.LangLevelMapFragment"
+        android:label="闯关地图">
+        <argument
+            android:name="subject"
+            android:defaultValue="pinyin"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/levelMapFragment"
+        android:name="com.kidsmat.app.ui.math.LevelMapFragment"
+        android:label="闯关地图" />
+
+    <fragment
+        android:id="@+id/mathScenesFragment"
+        android:name="com.kidsmat.app.ui.math.MathScenesFragment"
+        android:label="生活数学" />
+
+    <fragment
+        android:id="@+id/mathReportFragment"
+        android:name="com.kidsmat.app.ui.report.MathReportFragment"
+        android:label="学习报告" />
+
+    <!-- 识字域（P3） -->
+    <fragment
+        android:id="@+id/literacyHomeFragment"
+        android:name="com.kidsmat.app.ui.literacy.LiteracyHomeFragment"
+        android:label="识字花园">
+        <action
+            android:id="@+id/action_lit_home_to_level_map"
+            app:destination="@id/litLevelMapFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <!-- 主题导图 / 字根花园：同一页面带 view 参数，避免复制两份实现 -->
+        <action
+            android:id="@+id/action_lit_home_to_theme"
+            app:destination="@id/charAtlasFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit">
+            <argument
+                android:name="view"
+                android:defaultValue="theme"
+                app:argType="string" />
+        </action>
+        <action
+            android:id="@+id/action_lit_home_to_family"
+            app:destination="@id/charAtlasFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit">
+            <argument
+                android:name="view"
+                android:defaultValue="family"
+                app:argType="string" />
+        </action>
+        <action
+            android:id="@+id/action_lit_home_to_bank"
+            app:destination="@id/charBankFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_lit_home_to_evo"
+            app:destination="@id/evolutionFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_lit_home_to_cards"
+            app:destination="@id/savedCardsFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+    </fragment>
+
+    <!-- 识字查阅页：主题导图（5 主题）/ 字根花园（字族 + 偏旁）共用一个 Fragment -->
+    <fragment
+        android:id="@+id/charAtlasFragment"
+        android:name="com.kidsmat.app.ui.literacy.CharAtlasFragment"
+        android:label="主题导图">
+        <argument
+            android:name="view"
+            android:defaultValue="all"
+            app:argType="string" />
+    </fragment>
+
+    <!-- 字卡详情页：任何入口点字都到这里，参数 zi（单个汉字） -->
+    <fragment
+        android:id="@+id/charDetailFragment"
+        android:name="com.kidsmat.app.ui.literacy.CharDetailFragment"
+        android:label="字卡">
+        <argument
+            android:name="zi"
+            app:argType="string"
+            app:nullable="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/charBankFragment"
+        android:name="com.kidsmat.app.ui.literacy.CharBankFragment"
+        android:label="千字库" />
+
+    <!-- 象形字：6 个字的演变与来历（原 P3 前独立入口，已恢复） -->
+    <fragment
+        android:id="@+id/evolutionFragment"
+        android:name="com.kidsmat.app.ui.literacy.EvolutionFragment"
+        android:label="象形字" />
+
+    <!-- 识字闯关地图：10 关 × 20 字，主线入口（P4） -->
+    <fragment
+        android:id="@+id/litLevelMapFragment"
+        android:name="com.kidsmat.app.ui.literacy.LitLevelMapFragment"
+        android:label="闯关地图" />
+
+    <fragment
+        android:id="@+id/savedCardsFragment"
+        android:name="com.kidsmat.app.ui.literacy.SavedCardsFragment"
+        android:label="复习卡" />
+
+    <!-- 家长中心（P4） -->
+    <fragment
+        android:id="@+id/parentFragment"
+        android:name="com.kidsmat.app.ui.parent.ParentFragment"
+        android:label="家长中心">
+        <action
+            android:id="@+id/action_parent_to_report"
+            app:destination="@id/mathReportFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_parent_to_review"
+            app:destination="@id/reviewListFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+        <action
+            android:id="@+id/action_parent_to_settings"
+            app:destination="@id/parentSettingsFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reviewListFragment"
+        android:name="com.kidsmat.app.ui.parent.ReviewListFragment"
+        android:label="练习复盘">
+        <action
+            android:id="@+id/action_review_to_detail"
+            app:destination="@id/reviewDetailFragment"
+            app:enterAnim="@anim/nav_enter"
+            app:exitAnim="@anim/nav_exit"
+            app:popEnterAnim="@anim/nav_pop_enter"
+            app:popExitAnim="@anim/nav_pop_exit" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reviewDetailFragment"
+        android:name="com.kidsmat.app.ui.parent.ReviewDetailFragment"
+        android:label="复盘详情" />
+
+    <fragment
+        android:id="@+id/parentSettingsFragment"
+        android:name="com.kidsmat.app.ui.parent.ParentSettingsFragment"
+        android:label="家长设置" />
+
+</navigation>

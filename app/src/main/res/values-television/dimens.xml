@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================================================================ -->
+    <!-- 电视行为令牌 (uimode=television)                                   -->
+    <!--                                                                -->
+    <!-- 尺寸令牌（spacing / text / radius / stroke / kid_badge）已改为   -->
+    <!-- 由 sw 维度统一分档（values / sw600dp / sw720dp），本目录不再重复，-->
+    <!-- 避免与 sw720dp 双份漂移。                                        -->
+    <!--                                                                -->
+    <!-- 本目录只保留 TV 独有的「行为」令牌：过扫描安全区、遥控器焦点、      -->
+    <!-- 卡片/按钮最小可辨识尺寸。现代电视（1080p 及以上）sw 均 >=720dp，   -->
+    <!-- 实际尺寸由 values-sw720dp 提供；此处兜底极少数上报 television    -->
+    <!-- 但 sw<720dp 的异常 ROM。                                         -->
+    <!-- ================================================================ -->
+
+    <!-- 过扫描安全区：官方建议 5% ≈ 横向 48dp / 纵向 27dp -->
+    <dimen name="tv_overscan_horizontal">48dp</dimen>
+    <dimen name="tv_overscan_vertical">27dp</dimen>
+
+    <!-- 遥控器焦点态描边与内边距 -->
+    <dimen name="tv_focus_stroke">3dp</dimen>
+    <dimen name="tv_focus_padding">12dp</dimen>
+
+    <!-- 焦点卡片最小尺寸：遥控器可辨识目标 -->
+    <dimen name="tv_card_min_width">320dp</dimen>
+    <dimen name="tv_button_min_height">64dp</dimen>
+    <dimen name="tv_poster_width">320dp</dimen>
+    <dimen name="tv_poster_height">180dp</dimen>
+
+    <!-- 电视页面四周留白 = 过扫描安全区（唯一 TV 相关的尺寸语义差异） -->
+    <dimen name="spacing_page_horizontal">@dimen/tv_overscan_horizontal</dimen>
+    <dimen name="spacing_page_top">@dimen/tv_overscan_vertical</dimen>
+
+</resources>

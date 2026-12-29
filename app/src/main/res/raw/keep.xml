@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  release 包开了 shrinkResources，而点读音频的名字是运行时拼出来的：
+  PinyinAudioPlayer 用 Resources.getIdentifier(name, "raw", pkg) 按 assets 里的
+  raw 字段查 @raw/<拼音>，静态分析看不到任何引用。
+  这类资源一旦被裁，表现是「拼音城堡点读全哑，日志只有一行 缺少点读音频」，
+  排查成本极高（release 专属，debug 永远复现不了）。这里显式声明保留，
+  不依赖工具链当前恰好没裁。
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/*" />

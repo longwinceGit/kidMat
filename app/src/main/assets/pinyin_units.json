@@ -1,0 +1,758 @@
+[
+  {
+    "id": "b",
+    "type": "initial",
+    "call": "玻",
+    "order": 1,
+    "example": {
+      "syllable": "ba",
+      "zi": "八",
+      "emoji": "8️⃣"
+    },
+    "tip": "双唇闭紧，突然放开"
+  },
+  {
+    "id": "p",
+    "type": "initial",
+    "call": "坡",
+    "order": 2,
+    "example": {
+      "syllable": "pa",
+      "zi": "爬",
+      "emoji": "🧗"
+    },
+    "tip": "双唇放开，送出一口气"
+  },
+  {
+    "id": "m",
+    "type": "initial",
+    "call": "摸",
+    "order": 3,
+    "example": {
+      "syllable": "ma",
+      "zi": "妈",
+      "emoji": "👩"
+    },
+    "tip": "双唇闭紧，声音从鼻子出来"
+  },
+  {
+    "id": "f",
+    "type": "initial",
+    "call": "佛",
+    "order": 4,
+    "example": {
+      "syllable": "fa",
+      "zi": "发",
+      "emoji": "💇"
+    },
+    "tip": "上牙咬下唇，轻轻吹气"
+  },
+  {
+    "id": "d",
+    "type": "initial",
+    "call": "得",
+    "order": 5,
+    "example": {
+      "syllable": "da",
+      "zi": "大",
+      "emoji": "🐘"
+    },
+    "tip": "舌尖抵上牙床，突然放开"
+  },
+  {
+    "id": "t",
+    "type": "initial",
+    "call": "特",
+    "order": 6,
+    "example": {
+      "syllable": "ta",
+      "zi": "他",
+      "emoji": "🧑"
+    },
+    "tip": "舌尖抵上牙床，送出一口气"
+  },
+  {
+    "id": "n",
+    "type": "initial",
+    "call": "讷",
+    "order": 7,
+    "example": {
+      "syllable": "na",
+      "zi": "拿",
+      "emoji": "🤲"
+    },
+    "tip": "舌尖抵上牙床，声音从鼻子出来"
+  },
+  {
+    "id": "l",
+    "type": "initial",
+    "call": "勒",
+    "order": 8,
+    "example": {
+      "syllable": "la",
+      "zi": "拉",
+      "emoji": "🪢"
+    },
+    "tip": "舌尖抵上牙床，从两边出来"
+  },
+  {
+    "id": "g",
+    "type": "initial",
+    "call": "哥",
+    "order": 9,
+    "example": {
+      "syllable": "ge",
+      "zi": "哥",
+      "emoji": "👦"
+    },
+    "tip": "舌根抵软腭，突然放开"
+  },
+  {
+    "id": "k",
+    "type": "initial",
+    "call": "科",
+    "order": 10,
+    "example": {
+      "syllable": "ke",
+      "zi": "课",
+      "emoji": "📖"
+    },
+    "tip": "舌根抵软腭，送出一口气"
+  },
+  {
+    "id": "h",
+    "type": "initial",
+    "call": "喝",
+    "order": 11,
+    "example": {
+      "syllable": "he",
+      "zi": "河",
+      "emoji": "🏞"
+    },
+    "tip": "舌根靠近软腭，摩擦出气"
+  },
+  {
+    "id": "j",
+    "type": "initial",
+    "call": "基",
+    "order": 12,
+    "example": {
+      "syllable": "ji",
+      "zi": "鸡",
+      "emoji": "🐔"
+    },
+    "tip": "舌面抵硬腭，轻轻放开"
+  },
+  {
+    "id": "q",
+    "type": "initial",
+    "call": "欺",
+    "order": 13,
+    "example": {
+      "syllable": "qi",
+      "zi": "七",
+      "emoji": "7️⃣"
+    },
+    "tip": "舌面抵硬腭，送出一口气"
+  },
+  {
+    "id": "x",
+    "type": "initial",
+    "call": "希",
+    "order": 14,
+    "example": {
+      "syllable": "xi",
+      "zi": "西",
+      "emoji": "🌇"
+    },
+    "tip": "舌面靠近硬腭，摩擦出气"
+  },
+  {
+    "id": "zh",
+    "type": "initial",
+    "call": "知",
+    "order": 15,
+    "example": {
+      "syllable": "zhi",
+      "zi": "知",
+      "emoji": "💡"
+    },
+    "tip": "舌尖上翘抵硬腭，突然放开"
+  },
+  {
+    "id": "ch",
+    "type": "initial",
+    "call": "吃",
+    "order": 16,
+    "example": {
+      "syllable": "chi",
+      "zi": "吃",
+      "emoji": "🍚"
+    },
+    "tip": "舌尖上翘，送出一口气"
+  },
+  {
+    "id": "sh",
+    "type": "initial",
+    "call": "诗",
+    "order": 17,
+    "example": {
+      "syllable": "shi",
+      "zi": "狮",
+      "emoji": "🦁"
+    },
+    "tip": "舌尖上翘，摩擦出气"
+  },
+  {
+    "id": "r",
+    "type": "initial",
+    "call": "日",
+    "order": 18,
+    "example": {
+      "syllable": "ri",
+      "zi": "日",
+      "emoji": "☀️"
+    },
+    "tip": "舌尖上翘，声带振动"
+  },
+  {
+    "id": "z",
+    "type": "initial",
+    "call": "资",
+    "order": 19,
+    "example": {
+      "syllable": "zi",
+      "zi": "字",
+      "emoji": "🔤"
+    },
+    "tip": "舌尖平抵上牙床，突然放开"
+  },
+  {
+    "id": "c",
+    "type": "initial",
+    "call": "雌",
+    "order": 20,
+    "example": {
+      "syllable": "ci",
+      "zi": "词",
+      "emoji": "📝"
+    },
+    "tip": "舌尖平抵，送出一口气"
+  },
+  {
+    "id": "s",
+    "type": "initial",
+    "call": "思",
+    "order": 21,
+    "example": {
+      "syllable": "si",
+      "zi": "四",
+      "emoji": "4️⃣"
+    },
+    "tip": "舌尖平抵，摩擦出气"
+  },
+  {
+    "id": "y",
+    "type": "initial",
+    "call": "衣",
+    "order": 22,
+    "example": {
+      "syllable": "yi",
+      "zi": "衣",
+      "emoji": "👕"
+    },
+    "tip": "嘴角向两边拉开"
+  },
+  {
+    "id": "w",
+    "type": "initial",
+    "call": "乌",
+    "order": 23,
+    "example": {
+      "syllable": "wu",
+      "zi": "屋",
+      "emoji": "🏠"
+    },
+    "tip": "嘴唇收圆，向前突出"
+  },
+  {
+    "id": "a",
+    "type": "final",
+    "call": "啊",
+    "order": 31,
+    "example": {
+      "syllable": "a",
+      "zi": "啊",
+      "emoji": "😮"
+    },
+    "tip": "嘴巴张大，声音响亮"
+  },
+  {
+    "id": "o",
+    "type": "final",
+    "call": "喔",
+    "order": 32,
+    "example": {
+      "syllable": "o",
+      "zi": "哦",
+      "emoji": "😯"
+    },
+    "tip": "嘴唇收圆，舌头后缩"
+  },
+  {
+    "id": "e",
+    "type": "final",
+    "call": "鹅",
+    "order": 33,
+    "example": {
+      "syllable": "e",
+      "zi": "鹅",
+      "emoji": "🦢"
+    },
+    "tip": "嘴巴扁扁，舌头后缩"
+  },
+  {
+    "id": "i",
+    "type": "final",
+    "call": "衣",
+    "order": 34,
+    "example": {
+      "syllable": "yi",
+      "zi": "衣",
+      "emoji": "👕"
+    },
+    "tip": "嘴角拉开，牙齿对齐"
+  },
+  {
+    "id": "u",
+    "type": "final",
+    "call": "乌",
+    "order": 35,
+    "example": {
+      "syllable": "wu",
+      "zi": "屋",
+      "emoji": "🏠"
+    },
+    "tip": "嘴唇收圆，向前突出"
+  },
+  {
+    "id": "ü",
+    "type": "final",
+    "call": "迂",
+    "order": 36,
+    "example": {
+      "syllable": "yu",
+      "zi": "鱼",
+      "emoji": "🐟"
+    },
+    "tip": "嘴唇收圆，舌头前伸"
+  },
+  {
+    "id": "ai",
+    "type": "final",
+    "call": "哀",
+    "order": 37,
+    "example": {
+      "syllable": "ai",
+      "zi": "爱",
+      "emoji": "❤️"
+    },
+    "tip": "从 a 滑到 i"
+  },
+  {
+    "id": "ei",
+    "type": "final",
+    "call": "诶",
+    "order": 38,
+    "example": {
+      "syllable": "bei",
+      "zi": "杯",
+      "emoji": "🥤"
+    },
+    "tip": "从 e 滑到 i"
+  },
+  {
+    "id": "ui",
+    "type": "final",
+    "call": "威",
+    "order": 39,
+    "example": {
+      "syllable": "dui",
+      "zi": "对",
+      "emoji": "✅"
+    },
+    "tip": "从 u 滑到 i"
+  },
+  {
+    "id": "ao",
+    "type": "final",
+    "call": "凹",
+    "order": 40,
+    "example": {
+      "syllable": "ao",
+      "zi": "袄",
+      "emoji": "🧥"
+    },
+    "tip": "从 a 滑到 o"
+  },
+  {
+    "id": "ou",
+    "type": "final",
+    "call": "欧",
+    "order": 41,
+    "example": {
+      "syllable": "ou",
+      "zi": "藕",
+      "emoji": "🪷"
+    },
+    "tip": "从 o 滑到 u"
+  },
+  {
+    "id": "iu",
+    "type": "final",
+    "call": "优",
+    "order": 42,
+    "example": {
+      "syllable": "liu",
+      "zi": "六",
+      "emoji": "6️⃣"
+    },
+    "tip": "从 i 滑到 u"
+  },
+  {
+    "id": "ie",
+    "type": "final",
+    "call": "耶",
+    "order": 43,
+    "example": {
+      "syllable": "xie",
+      "zi": "鞋",
+      "emoji": "👟"
+    },
+    "tip": "从 i 滑到 e"
+  },
+  {
+    "id": "üe",
+    "type": "final",
+    "call": "约",
+    "order": 44,
+    "example": {
+      "syllable": "yue",
+      "zi": "月",
+      "emoji": "🌙"
+    },
+    "tip": "从 ü 滑到 e"
+  },
+  {
+    "id": "er",
+    "type": "final",
+    "call": "儿",
+    "order": 45,
+    "example": {
+      "syllable": "er",
+      "zi": "儿",
+      "emoji": "👶"
+    },
+    "tip": "舌头卷起来"
+  },
+  {
+    "id": "an",
+    "type": "final",
+    "call": "安",
+    "order": 46,
+    "example": {
+      "syllable": "an",
+      "zi": "安",
+      "emoji": "🏠"
+    },
+    "tip": "a 后面带鼻音"
+  },
+  {
+    "id": "en",
+    "type": "final",
+    "call": "恩",
+    "order": 47,
+    "example": {
+      "syllable": "en",
+      "zi": "恩",
+      "emoji": "🙏"
+    },
+    "tip": "e 后面带鼻音"
+  },
+  {
+    "id": "in",
+    "type": "final",
+    "call": "因",
+    "order": 48,
+    "example": {
+      "syllable": "yin",
+      "zi": "音",
+      "emoji": "🎵"
+    },
+    "tip": "i 后面带鼻音"
+  },
+  {
+    "id": "un",
+    "type": "final",
+    "call": "温",
+    "order": 49,
+    "example": {
+      "syllable": "yun",
+      "zi": "云",
+      "emoji": "☁️"
+    },
+    "tip": "u 后面带鼻音"
+  },
+  {
+    "id": "ün",
+    "type": "final",
+    "call": "晕",
+    "order": 50,
+    "example": {
+      "syllable": "jun",
+      "zi": "军",
+      "emoji": "🪖"
+    },
+    "tip": "ü 后面带鼻音"
+  },
+  {
+    "id": "ang",
+    "type": "final",
+    "call": "昂",
+    "order": 51,
+    "example": {
+      "syllable": "bang",
+      "zi": "帮",
+      "emoji": "🤝"
+    },
+    "tip": "a 后面带后鼻音"
+  },
+  {
+    "id": "eng",
+    "type": "final",
+    "call": "鞥",
+    "order": 52,
+    "example": {
+      "syllable": "deng",
+      "zi": "灯",
+      "emoji": "💡"
+    },
+    "tip": "e 后面带后鼻音"
+  },
+  {
+    "id": "ing",
+    "type": "final",
+    "call": "英",
+    "order": 53,
+    "example": {
+      "syllable": "ying",
+      "zi": "鹰",
+      "emoji": "🦅"
+    },
+    "tip": "i 后面带后鼻音"
+  },
+  {
+    "id": "ong",
+    "type": "final",
+    "call": "翁",
+    "order": 54,
+    "example": {
+      "syllable": "hong",
+      "zi": "红",
+      "emoji": "🔴"
+    },
+    "tip": "o 后面带后鼻音"
+  },
+  {
+    "id": "zhi",
+    "type": "whole",
+    "call": "知",
+    "order": 61,
+    "example": {
+      "syllable": "zhi",
+      "zi": "知",
+      "emoji": "💡"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "chi",
+    "type": "whole",
+    "call": "吃",
+    "order": 62,
+    "example": {
+      "syllable": "chi",
+      "zi": "吃",
+      "emoji": "🍚"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "shi",
+    "type": "whole",
+    "call": "狮",
+    "order": 63,
+    "example": {
+      "syllable": "shi",
+      "zi": "狮",
+      "emoji": "🦁"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "ri",
+    "type": "whole",
+    "call": "日",
+    "order": 64,
+    "example": {
+      "syllable": "ri",
+      "zi": "日",
+      "emoji": "☀️"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "zi",
+    "type": "whole",
+    "call": "字",
+    "order": 65,
+    "example": {
+      "syllable": "zi",
+      "zi": "字",
+      "emoji": "🔤"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "ci",
+    "type": "whole",
+    "call": "词",
+    "order": 66,
+    "example": {
+      "syllable": "ci",
+      "zi": "词",
+      "emoji": "📝"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "si",
+    "type": "whole",
+    "call": "四",
+    "order": 67,
+    "example": {
+      "syllable": "si",
+      "zi": "四",
+      "emoji": "4️⃣"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "yi",
+    "type": "whole",
+    "call": "衣",
+    "order": 68,
+    "example": {
+      "syllable": "yi",
+      "zi": "衣",
+      "emoji": "👕"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "wu",
+    "type": "whole",
+    "call": "屋",
+    "order": 69,
+    "example": {
+      "syllable": "wu",
+      "zi": "屋",
+      "emoji": "🏠"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "yu",
+    "type": "whole",
+    "call": "鱼",
+    "order": 70,
+    "example": {
+      "syllable": "yu",
+      "zi": "鱼",
+      "emoji": "🐟"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "ye",
+    "type": "whole",
+    "call": "叶",
+    "order": 71,
+    "example": {
+      "syllable": "ye",
+      "zi": "叶",
+      "emoji": "🍃"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "yue",
+    "type": "whole",
+    "call": "月",
+    "order": 72,
+    "example": {
+      "syllable": "yue",
+      "zi": "月",
+      "emoji": "🌙"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "yuan",
+    "type": "whole",
+    "call": "圆",
+    "order": 73,
+    "example": {
+      "syllable": "yuan",
+      "zi": "圆",
+      "emoji": "⭕"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "yin",
+    "type": "whole",
+    "call": "音",
+    "order": 74,
+    "example": {
+      "syllable": "yin",
+      "zi": "音",
+      "emoji": "🎵"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "yun",
+    "type": "whole",
+    "call": "云",
+    "order": 75,
+    "example": {
+      "syllable": "yun",
+      "zi": "云",
+      "emoji": "☁️"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  },
+  {
+    "id": "ying",
+    "type": "whole",
+    "call": "鹰",
+    "order": 76,
+    "example": {
+      "syllable": "ying",
+      "zi": "鹰",
+      "emoji": "🦅"
+    },
+    "tip": "整体认读，不用拼，直接读"
+  }
+]

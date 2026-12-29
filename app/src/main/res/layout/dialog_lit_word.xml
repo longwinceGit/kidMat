@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 汉字详情：字 + 拼音 + 组词 + 例句 + 朗读/收藏按钮。 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/bg_page"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_xl">
+
+    <TextView
+        android:id="@+id/tv_word_zi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:textSize="@dimen/lit_dialog_zi_text"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_word_pinyin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:textAppearance="@style/TextAppearance.KidsMat.Body" />
+
+    <TextView
+        android:id="@+id/tv_word_word"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:textAppearance="@style/TextAppearance.KidsMat.CardTitle" />
+
+    <TextView
+        android:id="@+id/tv_word_sentence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:gravity="center_horizontal"
+        android:textAppearance="@style/TextAppearance.KidsMat.Body" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btn_word_speak"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/tv_focus_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:nextFocusRight="@id/btn_word_save"
+            android:padding="@dimen/spacing_md"
+            android:stateListAnimator="@animator/tv_focus_scale"
+            android:text="@string/lit_btn_speak"
+            android:textAppearance="@style/TextAppearance.KidsMat.Body" />
+
+        <TextView
+            android:id="@+id/btn_word_save"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_lg"
+            android:layout_weight="1"
+            android:background="@drawable/tv_focus_selector"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:nextFocusLeft="@id/btn_word_speak"
+            android:padding="@dimen/spacing_md"
+            android:stateListAnimator="@animator/tv_focus_scale"
+            android:text="@string/lit_btn_save"
+            android:textAppearance="@style/TextAppearance.KidsMat.Body" />
+    </LinearLayout>
+
+</LinearLayout>

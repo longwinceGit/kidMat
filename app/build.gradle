@@ -1,0 +1,107 @@
+import java.util.Properties
+
+plugins {
+    alias(libs.plugins.android.application)
+}
+
+// 从 local.properties（gitignored）读取百度 TTS 密钥，注入 BuildConfig，
+// 避免密钥硬编码进源码仓库。未配置时使用占位默认值，运行期自动降级本地 TTS。
+def localProps = new Properties()
+def localPropsFile = rootProject.file('local.properties')
+if (localPropsFile.exists()) {
+    localPropsFile.withInputStream { localProps.load(it) }
+}
+def baiduApiKey = localProps.getProperty('baidu.tts.apiKey', 'PLACEHOLDER_API_KEY')
+def baiduSecretKey = localProps.getProperty('baidu.tts.secretKey', 'PLACEHOLDER_SECRET_KEY')
+
+// release 签名：凭据保存在 local.properties（gitignored），未配置时跳过签名不阻断构建。
+// 需配置四项：kidsmat.storeFile / kidsmat.storePassword / kidsmat.keyAlias / kidsmat.keyPassword
+def signingProps = [
+        storeFile    : localProps.getProperty('kidsmat.storeFile'),
+        storePassword: localProps.getProperty('kidsmat.storePassword'),
+        keyAlias     : localProps.getProperty('kidsmat.keyAlias'),
+        keyPassword  : localProps.getProperty('kidsmat.keyPassword')
+]
+def hasSigning = signingProps.storeFile != null && signingProps.storePassword != null
+        && signingProps.keyAlias != null && signingProps.keyPassword != null
+
+android {
+    namespace 'com.kidsmat.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.kidsmat.app"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        buildConfigField 'String', 'BAIDU_TTS_API_KEY', "\"${baiduApiKey}\""
+        buildConfigField 'String', 'BAIDU_TTS_SECRET_KEY', "\"${baiduSecretKey}\""
+    }
+
+    buildFeatures {
+        viewBinding true
+        buildConfig true
+    }
+
+    lint {
+        baseline = file("lint-baseline.xml")
+        // 存量告警不阻断构建；新增告警仍会报错，由 CI 拦截
+        abortOnError true
+    }
+
+    if (hasSigning) {
+        signingConfigs {
+            release {
+                storeFile rootProject.file(signingProps.storeFile)
+                storePassword signingProps.storePassword
+                keyAlias signingProps.keyAlias
+                keyPassword signingProps.keyPassword
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (hasSigning) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // 单元测试：出题引擎范围校验
+    testImplementation libs.junit
+
+    // Material Design 3（主题与通用控件）
+    implementation libs.material
+
+    // AndroidX 基础
+    implementation libs.androidx.core
+    implementation libs.androidx.appcompat
+    implementation libs.androidx.constraintlayout
+
+    // Navigation：Fragment 导航骨架
+    implementation libs.androidx.navigation.fragment
+    implementation libs.androidx.navigation.ui
+
+    // 会话状态保存：ViewModel + SavedStateHandle（练习页进程回收后恢复原题）
+    implementation libs.androidx.lifecycle.viewmodel
+    implementation libs.androidx.lifecycle.viewmodel.savedstate
+
+    // RecyclerView：千字库/字卡等列表
+    implementation libs.androidx.recyclerview
+
+    // Gson：进度存储与题库序列化
+    implementation libs.gson
+}

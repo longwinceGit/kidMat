@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  页面进入：纯淡入，250ms。
+  刻意不做位移（左右滑入）：电视有 overscan，画面边缘本身被裁掉一圈，
+  整页位移会让边缘内容一进一出地闪；淡入在 3m 观看距离上也更柔和，不抢注意力。
+-->
+<alpha xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="250"
+    android:fromAlpha="0.0"
+    android:interpolator="@android:interpolator/decelerate_quad"
+    android:toAlpha="1.0" />

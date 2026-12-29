@@ -1,0 +1,2972 @@
+[
+  {
+    "s": "a",
+    "initial": "",
+    "final": "a",
+    "level": 1
+  },
+  {
+    "s": "o",
+    "initial": "",
+    "final": "o",
+    "level": 1
+  },
+  {
+    "s": "e",
+    "initial": "",
+    "final": "e",
+    "level": 1
+  },
+  {
+    "s": "ai",
+    "initial": "",
+    "final": "ai",
+    "level": 1
+  },
+  {
+    "s": "ei",
+    "initial": "",
+    "final": "ei",
+    "level": 1
+  },
+  {
+    "s": "ao",
+    "initial": "",
+    "final": "ao",
+    "level": 1
+  },
+  {
+    "s": "ou",
+    "initial": "",
+    "final": "ou",
+    "level": 1
+  },
+  {
+    "s": "an",
+    "initial": "",
+    "final": "an",
+    "level": 1
+  },
+  {
+    "s": "en",
+    "initial": "",
+    "final": "en",
+    "level": 1
+  },
+  {
+    "s": "ang",
+    "initial": "",
+    "final": "ang",
+    "level": 1
+  },
+  {
+    "s": "eng",
+    "initial": "",
+    "final": "eng",
+    "level": 1
+  },
+  {
+    "s": "er",
+    "initial": "",
+    "final": "er",
+    "level": 1
+  },
+  {
+    "s": "ba",
+    "initial": "b",
+    "final": "a",
+    "level": 2,
+    "tones": [
+      "八",
+      "拔",
+      "把",
+      "爸"
+    ]
+  },
+  {
+    "s": "bo",
+    "initial": "b",
+    "final": "o",
+    "level": 2,
+    "tones": [
+      "波",
+      "伯",
+      "跛",
+      "薄"
+    ]
+  },
+  {
+    "s": "bai",
+    "initial": "b",
+    "final": "ai",
+    "level": 3,
+    "tones": [
+      "掰",
+      "白",
+      "百",
+      "败"
+    ]
+  },
+  {
+    "s": "bei",
+    "initial": "b",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "bao",
+    "initial": "b",
+    "final": "ao",
+    "level": 3,
+    "tones": [
+      "包",
+      "雹",
+      "宝",
+      "报"
+    ]
+  },
+  {
+    "s": "ban",
+    "initial": "b",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "ben",
+    "initial": "b",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "bang",
+    "initial": "b",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "beng",
+    "initial": "b",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "bi",
+    "initial": "b",
+    "final": "i",
+    "level": 2,
+    "tones": [
+      "逼",
+      "鼻",
+      "比",
+      "必"
+    ]
+  },
+  {
+    "s": "bie",
+    "initial": "b",
+    "final": "ie",
+    "level": 4
+  },
+  {
+    "s": "biao",
+    "initial": "b",
+    "final": "iao",
+    "level": 4
+  },
+  {
+    "s": "bian",
+    "initial": "b",
+    "final": "ian",
+    "level": 4
+  },
+  {
+    "s": "bin",
+    "initial": "b",
+    "final": "in",
+    "level": 4
+  },
+  {
+    "s": "bing",
+    "initial": "b",
+    "final": "ing",
+    "level": 4
+  },
+  {
+    "s": "bu",
+    "initial": "b",
+    "final": "u",
+    "level": 2
+  },
+  {
+    "s": "pa",
+    "initial": "p",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "po",
+    "initial": "p",
+    "final": "o",
+    "level": 2,
+    "tones": [
+      "坡",
+      "婆",
+      "叵",
+      "破"
+    ]
+  },
+  {
+    "s": "pai",
+    "initial": "p",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "pei",
+    "initial": "p",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "pao",
+    "initial": "p",
+    "final": "ao",
+    "level": 3,
+    "tones": [
+      "抛",
+      "袍",
+      "跑",
+      "泡"
+    ]
+  },
+  {
+    "s": "pou",
+    "initial": "p",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "pan",
+    "initial": "p",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "pen",
+    "initial": "p",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "pang",
+    "initial": "p",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "peng",
+    "initial": "p",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "pi",
+    "initial": "p",
+    "final": "i",
+    "level": 2,
+    "tones": [
+      "批",
+      "皮",
+      "匹",
+      "屁"
+    ]
+  },
+  {
+    "s": "pie",
+    "initial": "p",
+    "final": "ie",
+    "level": 4
+  },
+  {
+    "s": "piao",
+    "initial": "p",
+    "final": "iao",
+    "level": 4
+  },
+  {
+    "s": "pian",
+    "initial": "p",
+    "final": "ian",
+    "level": 4
+  },
+  {
+    "s": "pin",
+    "initial": "p",
+    "final": "in",
+    "level": 4
+  },
+  {
+    "s": "ping",
+    "initial": "p",
+    "final": "ing",
+    "level": 4
+  },
+  {
+    "s": "pu",
+    "initial": "p",
+    "final": "u",
+    "level": 2
+  },
+  {
+    "s": "ma",
+    "initial": "m",
+    "final": "a",
+    "level": 2,
+    "tones": [
+      "妈",
+      "麻",
+      "马",
+      "骂"
+    ]
+  },
+  {
+    "s": "mo",
+    "initial": "m",
+    "final": "o",
+    "level": 2,
+    "tones": [
+      "摸",
+      "磨",
+      "抹",
+      "墨"
+    ]
+  },
+  {
+    "s": "me",
+    "initial": "m",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "mai",
+    "initial": "m",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "mei",
+    "initial": "m",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "mao",
+    "initial": "m",
+    "final": "ao",
+    "level": 3,
+    "tones": [
+      "猫",
+      "毛",
+      "卯",
+      "帽"
+    ]
+  },
+  {
+    "s": "mou",
+    "initial": "m",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "man",
+    "initial": "m",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "men",
+    "initial": "m",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "mang",
+    "initial": "m",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "meng",
+    "initial": "m",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "mi",
+    "initial": "m",
+    "final": "i",
+    "level": 2,
+    "tones": [
+      "咪",
+      "迷",
+      "米",
+      "密"
+    ]
+  },
+  {
+    "s": "mie",
+    "initial": "m",
+    "final": "ie",
+    "level": 4
+  },
+  {
+    "s": "miao",
+    "initial": "m",
+    "final": "iao",
+    "level": 4
+  },
+  {
+    "s": "miu",
+    "initial": "m",
+    "final": "iu",
+    "level": 4
+  },
+  {
+    "s": "mian",
+    "initial": "m",
+    "final": "ian",
+    "level": 4
+  },
+  {
+    "s": "min",
+    "initial": "m",
+    "final": "in",
+    "level": 4
+  },
+  {
+    "s": "ming",
+    "initial": "m",
+    "final": "ing",
+    "level": 4
+  },
+  {
+    "s": "mu",
+    "initial": "m",
+    "final": "u",
+    "level": 2
+  },
+  {
+    "s": "fa",
+    "initial": "f",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "fo",
+    "initial": "f",
+    "final": "o",
+    "level": 2
+  },
+  {
+    "s": "fei",
+    "initial": "f",
+    "final": "ei",
+    "level": 3,
+    "tones": [
+      "飞",
+      "肥",
+      "匪",
+      "费"
+    ]
+  },
+  {
+    "s": "fou",
+    "initial": "f",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "fan",
+    "initial": "f",
+    "final": "an",
+    "level": 3,
+    "tones": [
+      "翻",
+      "烦",
+      "反",
+      "饭"
+    ]
+  },
+  {
+    "s": "fen",
+    "initial": "f",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "fang",
+    "initial": "f",
+    "final": "ang",
+    "level": 3,
+    "tones": [
+      "方",
+      "房",
+      "访",
+      "放"
+    ]
+  },
+  {
+    "s": "feng",
+    "initial": "f",
+    "final": "eng",
+    "level": 3,
+    "tones": [
+      "风",
+      "逢",
+      "讽",
+      "凤"
+    ]
+  },
+  {
+    "s": "fu",
+    "initial": "f",
+    "final": "u",
+    "level": 2,
+    "tones": [
+      "夫",
+      "服",
+      "府",
+      "付"
+    ]
+  },
+  {
+    "s": "da",
+    "initial": "d",
+    "final": "a",
+    "level": 2,
+    "tones": [
+      "搭",
+      "答",
+      "打",
+      "大"
+    ]
+  },
+  {
+    "s": "de",
+    "initial": "d",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "dai",
+    "initial": "d",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "dei",
+    "initial": "d",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "dao",
+    "initial": "d",
+    "final": "ao",
+    "level": 3
+  },
+  {
+    "s": "dou",
+    "initial": "d",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "dan",
+    "initial": "d",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "den",
+    "initial": "d",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "dang",
+    "initial": "d",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "deng",
+    "initial": "d",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "dong",
+    "initial": "d",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "di",
+    "initial": "d",
+    "final": "i",
+    "level": 2,
+    "tones": [
+      "低",
+      "敌",
+      "底",
+      "弟"
+    ]
+  },
+  {
+    "s": "die",
+    "initial": "d",
+    "final": "ie",
+    "level": 4
+  },
+  {
+    "s": "diao",
+    "initial": "d",
+    "final": "iao",
+    "level": 4
+  },
+  {
+    "s": "diu",
+    "initial": "d",
+    "final": "iu",
+    "level": 4
+  },
+  {
+    "s": "dian",
+    "initial": "d",
+    "final": "ian",
+    "level": 4
+  },
+  {
+    "s": "ding",
+    "initial": "d",
+    "final": "ing",
+    "level": 4
+  },
+  {
+    "s": "du",
+    "initial": "d",
+    "final": "u",
+    "level": 2,
+    "tones": [
+      "都",
+      "督",
+      "堵",
+      "度"
+    ]
+  },
+  {
+    "s": "duo",
+    "initial": "d",
+    "final": "uo",
+    "level": 4,
+    "tones": [
+      "多",
+      "夺",
+      "躲",
+      "舵"
+    ]
+  },
+  {
+    "s": "dui",
+    "initial": "d",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "duan",
+    "initial": "d",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "dun",
+    "initial": "d",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "ta",
+    "initial": "t",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "te",
+    "initial": "t",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "tai",
+    "initial": "t",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "tao",
+    "initial": "t",
+    "final": "ao",
+    "level": 3,
+    "tones": [
+      "掏",
+      "桃",
+      "讨",
+      "套"
+    ]
+  },
+  {
+    "s": "tou",
+    "initial": "t",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "tan",
+    "initial": "t",
+    "final": "an",
+    "level": 3,
+    "tones": [
+      "摊",
+      "谈",
+      "毯",
+      "探"
+    ]
+  },
+  {
+    "s": "tang",
+    "initial": "t",
+    "final": "ang",
+    "level": 3,
+    "tones": [
+      "汤",
+      "糖",
+      "躺",
+      "烫"
+    ]
+  },
+  {
+    "s": "teng",
+    "initial": "t",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "tong",
+    "initial": "t",
+    "final": "ong",
+    "level": 3,
+    "tones": [
+      "通",
+      "同",
+      "桶",
+      "痛"
+    ]
+  },
+  {
+    "s": "ti",
+    "initial": "t",
+    "final": "i",
+    "level": 2,
+    "tones": [
+      "梯",
+      "题",
+      "体",
+      "替"
+    ]
+  },
+  {
+    "s": "tie",
+    "initial": "t",
+    "final": "ie",
+    "level": 4
+  },
+  {
+    "s": "tiao",
+    "initial": "t",
+    "final": "iao",
+    "level": 4
+  },
+  {
+    "s": "tian",
+    "initial": "t",
+    "final": "ian",
+    "level": 4
+  },
+  {
+    "s": "ting",
+    "initial": "t",
+    "final": "ing",
+    "level": 4
+  },
+  {
+    "s": "tu",
+    "initial": "t",
+    "final": "u",
+    "level": 2,
+    "tones": [
+      "凸",
+      "图",
+      "土",
+      "兔"
+    ]
+  },
+  {
+    "s": "tuo",
+    "initial": "t",
+    "final": "uo",
+    "level": 4,
+    "tones": [
+      "拖",
+      "驼",
+      "妥",
+      "拓"
+    ]
+  },
+  {
+    "s": "tui",
+    "initial": "t",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "tuan",
+    "initial": "t",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "tun",
+    "initial": "t",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "na",
+    "initial": "n",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "ne",
+    "initial": "n",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "nai",
+    "initial": "n",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "nei",
+    "initial": "n",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "nao",
+    "initial": "n",
+    "final": "ao",
+    "level": 3
+  },
+  {
+    "s": "nou",
+    "initial": "n",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "nan",
+    "initial": "n",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "nen",
+    "initial": "n",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "nang",
+    "initial": "n",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "neng",
+    "initial": "n",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "nong",
+    "initial": "n",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "ni",
+    "initial": "n",
+    "final": "i",
+    "level": 2
+  },
+  {
+    "s": "nie",
+    "initial": "n",
+    "final": "ie",
+    "level": 4
+  },
+  {
+    "s": "niao",
+    "initial": "n",
+    "final": "iao",
+    "level": 4
+  },
+  {
+    "s": "niu",
+    "initial": "n",
+    "final": "iu",
+    "level": 4,
+    "tones": [
+      "妞",
+      "牛",
+      "扭",
+      "拗"
+    ]
+  },
+  {
+    "s": "nian",
+    "initial": "n",
+    "final": "ian",
+    "level": 4,
+    "tones": [
+      "蔫",
+      "年",
+      "捻",
+      "念"
+    ]
+  },
+  {
+    "s": "nin",
+    "initial": "n",
+    "final": "in",
+    "level": 4
+  },
+  {
+    "s": "niang",
+    "initial": "n",
+    "final": "iang",
+    "level": 4
+  },
+  {
+    "s": "ning",
+    "initial": "n",
+    "final": "ing",
+    "level": 4
+  },
+  {
+    "s": "nu",
+    "initial": "n",
+    "final": "u",
+    "level": 2
+  },
+  {
+    "s": "nuo",
+    "initial": "n",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "nuan",
+    "initial": "n",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "nü",
+    "initial": "n",
+    "final": "ü",
+    "level": 4
+  },
+  {
+    "s": "nüe",
+    "initial": "n",
+    "final": "üe",
+    "level": 4
+  },
+  {
+    "s": "la",
+    "initial": "l",
+    "final": "a",
+    "level": 2,
+    "tones": [
+      "拉",
+      "旯",
+      "喇",
+      "辣"
+    ]
+  },
+  {
+    "s": "le",
+    "initial": "l",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "lai",
+    "initial": "l",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "lei",
+    "initial": "l",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "lao",
+    "initial": "l",
+    "final": "ao",
+    "level": 3,
+    "tones": [
+      "捞",
+      "劳",
+      "老",
+      "涝"
+    ]
+  },
+  {
+    "s": "lou",
+    "initial": "l",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "lan",
+    "initial": "l",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "lang",
+    "initial": "l",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "leng",
+    "initial": "l",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "long",
+    "initial": "l",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "li",
+    "initial": "l",
+    "final": "i",
+    "level": 2,
+    "tones": [
+      "哩",
+      "梨",
+      "里",
+      "力"
+    ]
+  },
+  {
+    "s": "lia",
+    "initial": "l",
+    "final": "ia",
+    "level": 4
+  },
+  {
+    "s": "lie",
+    "initial": "l",
+    "final": "ie",
+    "level": 4
+  },
+  {
+    "s": "liao",
+    "initial": "l",
+    "final": "iao",
+    "level": 4
+  },
+  {
+    "s": "liu",
+    "initial": "l",
+    "final": "iu",
+    "level": 4
+  },
+  {
+    "s": "lian",
+    "initial": "l",
+    "final": "ian",
+    "level": 4
+  },
+  {
+    "s": "lin",
+    "initial": "l",
+    "final": "in",
+    "level": 4
+  },
+  {
+    "s": "liang",
+    "initial": "l",
+    "final": "iang",
+    "level": 4
+  },
+  {
+    "s": "ling",
+    "initial": "l",
+    "final": "ing",
+    "level": 4
+  },
+  {
+    "s": "lu",
+    "initial": "l",
+    "final": "u",
+    "level": 2,
+    "tones": [
+      "撸",
+      "炉",
+      "鲁",
+      "路"
+    ]
+  },
+  {
+    "s": "luo",
+    "initial": "l",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "luan",
+    "initial": "l",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "lun",
+    "initial": "l",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "lü",
+    "initial": "l",
+    "final": "ü",
+    "level": 4
+  },
+  {
+    "s": "lüe",
+    "initial": "l",
+    "final": "üe",
+    "level": 4
+  },
+  {
+    "s": "ga",
+    "initial": "g",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "ge",
+    "initial": "g",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "gai",
+    "initial": "g",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "gei",
+    "initial": "g",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "gao",
+    "initial": "g",
+    "final": "ao",
+    "level": 3
+  },
+  {
+    "s": "gou",
+    "initial": "g",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "gan",
+    "initial": "g",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "gen",
+    "initial": "g",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "gang",
+    "initial": "g",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "geng",
+    "initial": "g",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "gong",
+    "initial": "g",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "gu",
+    "initial": "g",
+    "final": "u",
+    "level": 2,
+    "tones": [
+      "姑",
+      "骨",
+      "古",
+      "故"
+    ]
+  },
+  {
+    "s": "gua",
+    "initial": "g",
+    "final": "ua",
+    "level": 4
+  },
+  {
+    "s": "guo",
+    "initial": "g",
+    "final": "uo",
+    "level": 4,
+    "tones": [
+      "锅",
+      "国",
+      "果",
+      "过"
+    ]
+  },
+  {
+    "s": "guai",
+    "initial": "g",
+    "final": "uai",
+    "level": 4
+  },
+  {
+    "s": "gui",
+    "initial": "g",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "guan",
+    "initial": "g",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "gun",
+    "initial": "g",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "guang",
+    "initial": "g",
+    "final": "uang",
+    "level": 4
+  },
+  {
+    "s": "ka",
+    "initial": "k",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "ke",
+    "initial": "k",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "kai",
+    "initial": "k",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "kei",
+    "initial": "k",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "kao",
+    "initial": "k",
+    "final": "ao",
+    "level": 3
+  },
+  {
+    "s": "kou",
+    "initial": "k",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "kan",
+    "initial": "k",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "ken",
+    "initial": "k",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "kang",
+    "initial": "k",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "keng",
+    "initial": "k",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "kong",
+    "initial": "k",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "ku",
+    "initial": "k",
+    "final": "u",
+    "level": 2
+  },
+  {
+    "s": "kua",
+    "initial": "k",
+    "final": "ua",
+    "level": 4
+  },
+  {
+    "s": "kuo",
+    "initial": "k",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "kuai",
+    "initial": "k",
+    "final": "uai",
+    "level": 4
+  },
+  {
+    "s": "kui",
+    "initial": "k",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "kuan",
+    "initial": "k",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "kun",
+    "initial": "k",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "kuang",
+    "initial": "k",
+    "final": "uang",
+    "level": 4
+  },
+  {
+    "s": "ha",
+    "initial": "h",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "he",
+    "initial": "h",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "hai",
+    "initial": "h",
+    "final": "ai",
+    "level": 3,
+    "tones": [
+      "嗨",
+      "孩",
+      "海",
+      "害"
+    ]
+  },
+  {
+    "s": "hei",
+    "initial": "h",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "hao",
+    "initial": "h",
+    "final": "ao",
+    "level": 3
+  },
+  {
+    "s": "hou",
+    "initial": "h",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "han",
+    "initial": "h",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "hen",
+    "initial": "h",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "hang",
+    "initial": "h",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "heng",
+    "initial": "h",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "hong",
+    "initial": "h",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "hu",
+    "initial": "h",
+    "final": "u",
+    "level": 2,
+    "tones": [
+      "呼",
+      "湖",
+      "虎",
+      "户"
+    ]
+  },
+  {
+    "s": "hua",
+    "initial": "h",
+    "final": "ua",
+    "level": 4
+  },
+  {
+    "s": "huo",
+    "initial": "h",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "huai",
+    "initial": "h",
+    "final": "uai",
+    "level": 4
+  },
+  {
+    "s": "hui",
+    "initial": "h",
+    "final": "ui",
+    "level": 4,
+    "tones": [
+      "灰",
+      "回",
+      "悔",
+      "会"
+    ]
+  },
+  {
+    "s": "huan",
+    "initial": "h",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "hun",
+    "initial": "h",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "huang",
+    "initial": "h",
+    "final": "uang",
+    "level": 4
+  },
+  {
+    "s": "ji",
+    "initial": "j",
+    "final": "i",
+    "level": 2,
+    "tones": [
+      "鸡",
+      "急",
+      "几",
+      "记"
+    ]
+  },
+  {
+    "s": "jia",
+    "initial": "j",
+    "final": "ia",
+    "level": 4,
+    "tones": [
+      "家",
+      "夹",
+      "假",
+      "架"
+    ]
+  },
+  {
+    "s": "jie",
+    "initial": "j",
+    "final": "ie",
+    "level": 4
+  },
+  {
+    "s": "jiao",
+    "initial": "j",
+    "final": "iao",
+    "level": 4
+  },
+  {
+    "s": "jiu",
+    "initial": "j",
+    "final": "iu",
+    "level": 4
+  },
+  {
+    "s": "jian",
+    "initial": "j",
+    "final": "ian",
+    "level": 4
+  },
+  {
+    "s": "jin",
+    "initial": "j",
+    "final": "in",
+    "level": 4
+  },
+  {
+    "s": "jiang",
+    "initial": "j",
+    "final": "iang",
+    "level": 4
+  },
+  {
+    "s": "jing",
+    "initial": "j",
+    "final": "ing",
+    "level": 4
+  },
+  {
+    "s": "jiong",
+    "initial": "j",
+    "final": "iong",
+    "level": 4
+  },
+  {
+    "s": "ju",
+    "initial": "j",
+    "final": "ü",
+    "level": 4,
+    "tones": [
+      "居",
+      "局",
+      "举",
+      "句"
+    ]
+  },
+  {
+    "s": "jue",
+    "initial": "j",
+    "final": "üe",
+    "level": 4
+  },
+  {
+    "s": "juan",
+    "initial": "j",
+    "final": "üan",
+    "level": 4
+  },
+  {
+    "s": "jun",
+    "initial": "j",
+    "final": "ün",
+    "level": 4
+  },
+  {
+    "s": "qi",
+    "initial": "q",
+    "final": "i",
+    "level": 2,
+    "tones": [
+      "七",
+      "骑",
+      "起",
+      "气"
+    ]
+  },
+  {
+    "s": "qia",
+    "initial": "q",
+    "final": "ia",
+    "level": 4
+  },
+  {
+    "s": "qie",
+    "initial": "q",
+    "final": "ie",
+    "level": 4,
+    "tones": [
+      "切",
+      "茄",
+      "且",
+      "怯"
+    ]
+  },
+  {
+    "s": "qiao",
+    "initial": "q",
+    "final": "iao",
+    "level": 4,
+    "tones": [
+      "敲",
+      "桥",
+      "巧",
+      "俏"
+    ]
+  },
+  {
+    "s": "qiu",
+    "initial": "q",
+    "final": "iu",
+    "level": 4
+  },
+  {
+    "s": "qian",
+    "initial": "q",
+    "final": "ian",
+    "level": 4,
+    "tones": [
+      "千",
+      "钱",
+      "浅",
+      "欠"
+    ]
+  },
+  {
+    "s": "qin",
+    "initial": "q",
+    "final": "in",
+    "level": 4
+  },
+  {
+    "s": "qiang",
+    "initial": "q",
+    "final": "iang",
+    "level": 4
+  },
+  {
+    "s": "qing",
+    "initial": "q",
+    "final": "ing",
+    "level": 4,
+    "tones": [
+      "青",
+      "情",
+      "请",
+      "庆"
+    ]
+  },
+  {
+    "s": "qiong",
+    "initial": "q",
+    "final": "iong",
+    "level": 4
+  },
+  {
+    "s": "qu",
+    "initial": "q",
+    "final": "ü",
+    "level": 4,
+    "tones": [
+      "区",
+      "渠",
+      "取",
+      "去"
+    ]
+  },
+  {
+    "s": "que",
+    "initial": "q",
+    "final": "üe",
+    "level": 4
+  },
+  {
+    "s": "quan",
+    "initial": "q",
+    "final": "üan",
+    "level": 4
+  },
+  {
+    "s": "qun",
+    "initial": "q",
+    "final": "ün",
+    "level": 4
+  },
+  {
+    "s": "xi",
+    "initial": "x",
+    "final": "i",
+    "level": 2,
+    "tones": [
+      "西",
+      "席",
+      "洗",
+      "细"
+    ]
+  },
+  {
+    "s": "xia",
+    "initial": "x",
+    "final": "ia",
+    "level": 4
+  },
+  {
+    "s": "xie",
+    "initial": "x",
+    "final": "ie",
+    "level": 4,
+    "tones": [
+      "些",
+      "鞋",
+      "写",
+      "谢"
+    ]
+  },
+  {
+    "s": "xiao",
+    "initial": "x",
+    "final": "iao",
+    "level": 4
+  },
+  {
+    "s": "xiu",
+    "initial": "x",
+    "final": "iu",
+    "level": 4
+  },
+  {
+    "s": "xian",
+    "initial": "x",
+    "final": "ian",
+    "level": 4,
+    "tones": [
+      "先",
+      "咸",
+      "显",
+      "线"
+    ]
+  },
+  {
+    "s": "xin",
+    "initial": "x",
+    "final": "in",
+    "level": 4
+  },
+  {
+    "s": "xiang",
+    "initial": "x",
+    "final": "iang",
+    "level": 4
+  },
+  {
+    "s": "xing",
+    "initial": "x",
+    "final": "ing",
+    "level": 4,
+    "tones": [
+      "星",
+      "行",
+      "醒",
+      "姓"
+    ]
+  },
+  {
+    "s": "xiong",
+    "initial": "x",
+    "final": "iong",
+    "level": 4
+  },
+  {
+    "s": "xu",
+    "initial": "x",
+    "final": "ü",
+    "level": 4,
+    "tones": [
+      "需",
+      "徐",
+      "许",
+      "续"
+    ]
+  },
+  {
+    "s": "xue",
+    "initial": "x",
+    "final": "üe",
+    "level": 4
+  },
+  {
+    "s": "xuan",
+    "initial": "x",
+    "final": "üan",
+    "level": 4
+  },
+  {
+    "s": "xun",
+    "initial": "x",
+    "final": "ün",
+    "level": 4
+  },
+  {
+    "s": "zha",
+    "initial": "zh",
+    "final": "a",
+    "level": 2,
+    "tones": [
+      "扎",
+      "闸",
+      "眨",
+      "炸"
+    ]
+  },
+  {
+    "s": "zhe",
+    "initial": "zh",
+    "final": "e",
+    "level": 2,
+    "tones": [
+      "遮",
+      "折",
+      "者",
+      "这"
+    ]
+  },
+  {
+    "s": "zhi",
+    "initial": "zh",
+    "final": "i",
+    "level": 4,
+    "tones": [
+      "知",
+      "直",
+      "只",
+      "治"
+    ]
+  },
+  {
+    "s": "zhai",
+    "initial": "zh",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "zhei",
+    "initial": "zh",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "zhao",
+    "initial": "zh",
+    "final": "ao",
+    "level": 3,
+    "tones": [
+      "招",
+      "着",
+      "找",
+      "照"
+    ]
+  },
+  {
+    "s": "zhou",
+    "initial": "zh",
+    "final": "ou",
+    "level": 3,
+    "tones": [
+      "周",
+      "轴",
+      "肘",
+      "皱"
+    ]
+  },
+  {
+    "s": "zhan",
+    "initial": "zh",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "zhen",
+    "initial": "zh",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "zhang",
+    "initial": "zh",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "zheng",
+    "initial": "zh",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "zhong",
+    "initial": "zh",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "zhu",
+    "initial": "zh",
+    "final": "u",
+    "level": 2,
+    "tones": [
+      "猪",
+      "竹",
+      "煮",
+      "住"
+    ]
+  },
+  {
+    "s": "zhua",
+    "initial": "zh",
+    "final": "ua",
+    "level": 4
+  },
+  {
+    "s": "zhuo",
+    "initial": "zh",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "zhuai",
+    "initial": "zh",
+    "final": "uai",
+    "level": 4
+  },
+  {
+    "s": "zhui",
+    "initial": "zh",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "zhuan",
+    "initial": "zh",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "zhun",
+    "initial": "zh",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "zhuang",
+    "initial": "zh",
+    "final": "uang",
+    "level": 4
+  },
+  {
+    "s": "cha",
+    "initial": "ch",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "che",
+    "initial": "ch",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "chi",
+    "initial": "ch",
+    "final": "i",
+    "level": 4,
+    "tones": [
+      "吃",
+      "池",
+      "尺",
+      "翅"
+    ]
+  },
+  {
+    "s": "chai",
+    "initial": "ch",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "chao",
+    "initial": "ch",
+    "final": "ao",
+    "level": 3,
+    "tones": [
+      "抄",
+      "朝",
+      "吵",
+      "炒"
+    ]
+  },
+  {
+    "s": "chou",
+    "initial": "ch",
+    "final": "ou",
+    "level": 3,
+    "tones": [
+      "抽",
+      "愁",
+      "丑",
+      "臭"
+    ]
+  },
+  {
+    "s": "chan",
+    "initial": "ch",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "chen",
+    "initial": "ch",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "chang",
+    "initial": "ch",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "cheng",
+    "initial": "ch",
+    "final": "eng",
+    "level": 3,
+    "tones": [
+      "称",
+      "城",
+      "逞",
+      "秤"
+    ]
+  },
+  {
+    "s": "chong",
+    "initial": "ch",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "chu",
+    "initial": "ch",
+    "final": "u",
+    "level": 2,
+    "tones": [
+      "出",
+      "除",
+      "楚",
+      "处"
+    ]
+  },
+  {
+    "s": "chua",
+    "initial": "ch",
+    "final": "ua",
+    "level": 4
+  },
+  {
+    "s": "chuo",
+    "initial": "ch",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "chuai",
+    "initial": "ch",
+    "final": "uai",
+    "level": 4
+  },
+  {
+    "s": "chui",
+    "initial": "ch",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "chuan",
+    "initial": "ch",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "chun",
+    "initial": "ch",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "chuang",
+    "initial": "ch",
+    "final": "uang",
+    "level": 4
+  },
+  {
+    "s": "sha",
+    "initial": "sh",
+    "final": "a",
+    "level": 2,
+    "tones": [
+      "沙",
+      "啥",
+      "傻",
+      "厦"
+    ]
+  },
+  {
+    "s": "she",
+    "initial": "sh",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "shi",
+    "initial": "sh",
+    "final": "i",
+    "level": 4,
+    "tones": [
+      "诗",
+      "十",
+      "使",
+      "是"
+    ]
+  },
+  {
+    "s": "shai",
+    "initial": "sh",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "shei",
+    "initial": "sh",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "shao",
+    "initial": "sh",
+    "final": "ao",
+    "level": 3,
+    "tones": [
+      "烧",
+      "勺",
+      "少",
+      "哨"
+    ]
+  },
+  {
+    "s": "shou",
+    "initial": "sh",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "shan",
+    "initial": "sh",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "shen",
+    "initial": "sh",
+    "final": "en",
+    "level": 3,
+    "tones": [
+      "身",
+      "神",
+      "审",
+      "肾"
+    ]
+  },
+  {
+    "s": "shang",
+    "initial": "sh",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "sheng",
+    "initial": "sh",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "shu",
+    "initial": "sh",
+    "final": "u",
+    "level": 2,
+    "tones": [
+      "书",
+      "熟",
+      "鼠",
+      "树"
+    ]
+  },
+  {
+    "s": "shua",
+    "initial": "sh",
+    "final": "ua",
+    "level": 4
+  },
+  {
+    "s": "shuo",
+    "initial": "sh",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "shuai",
+    "initial": "sh",
+    "final": "uai",
+    "level": 4
+  },
+  {
+    "s": "shui",
+    "initial": "sh",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "shuan",
+    "initial": "sh",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "shun",
+    "initial": "sh",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "shuang",
+    "initial": "sh",
+    "final": "uang",
+    "level": 4
+  },
+  {
+    "s": "ran",
+    "initial": "r",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "rang",
+    "initial": "r",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "re",
+    "initial": "r",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "ren",
+    "initial": "r",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "reng",
+    "initial": "r",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "ri",
+    "initial": "r",
+    "final": "i",
+    "level": 4
+  },
+  {
+    "s": "rong",
+    "initial": "r",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "rou",
+    "initial": "r",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "ru",
+    "initial": "r",
+    "final": "u",
+    "level": 2
+  },
+  {
+    "s": "rua",
+    "initial": "r",
+    "final": "ua",
+    "level": 4
+  },
+  {
+    "s": "ruo",
+    "initial": "r",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "rui",
+    "initial": "r",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "ruan",
+    "initial": "r",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "run",
+    "initial": "r",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "za",
+    "initial": "z",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "ze",
+    "initial": "z",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "zi",
+    "initial": "z",
+    "final": "i",
+    "level": 4
+  },
+  {
+    "s": "zai",
+    "initial": "z",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "zei",
+    "initial": "z",
+    "final": "ei",
+    "level": 3
+  },
+  {
+    "s": "zao",
+    "initial": "z",
+    "final": "ao",
+    "level": 3
+  },
+  {
+    "s": "zou",
+    "initial": "z",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "zan",
+    "initial": "z",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "zen",
+    "initial": "z",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "zang",
+    "initial": "z",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "zeng",
+    "initial": "z",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "zong",
+    "initial": "z",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "zu",
+    "initial": "z",
+    "final": "u",
+    "level": 2
+  },
+  {
+    "s": "zuo",
+    "initial": "z",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "zui",
+    "initial": "z",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "zuan",
+    "initial": "z",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "zun",
+    "initial": "z",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "ca",
+    "initial": "c",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "ce",
+    "initial": "c",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "ci",
+    "initial": "c",
+    "final": "i",
+    "level": 4
+  },
+  {
+    "s": "cai",
+    "initial": "c",
+    "final": "ai",
+    "level": 3,
+    "tones": [
+      "猜",
+      "才",
+      "彩",
+      "菜"
+    ]
+  },
+  {
+    "s": "cao",
+    "initial": "c",
+    "final": "ao",
+    "level": 3
+  },
+  {
+    "s": "cou",
+    "initial": "c",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "can",
+    "initial": "c",
+    "final": "an",
+    "level": 3,
+    "tones": [
+      "餐",
+      "残",
+      "惨",
+      "灿"
+    ]
+  },
+  {
+    "s": "cen",
+    "initial": "c",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "cang",
+    "initial": "c",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "ceng",
+    "initial": "c",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "cong",
+    "initial": "c",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "cu",
+    "initial": "c",
+    "final": "u",
+    "level": 2
+  },
+  {
+    "s": "cuo",
+    "initial": "c",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "cui",
+    "initial": "c",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "cuan",
+    "initial": "c",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "cun",
+    "initial": "c",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "sa",
+    "initial": "s",
+    "final": "a",
+    "level": 2
+  },
+  {
+    "s": "se",
+    "initial": "s",
+    "final": "e",
+    "level": 2
+  },
+  {
+    "s": "si",
+    "initial": "s",
+    "final": "i",
+    "level": 4
+  },
+  {
+    "s": "sai",
+    "initial": "s",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "sao",
+    "initial": "s",
+    "final": "ao",
+    "level": 3
+  },
+  {
+    "s": "sou",
+    "initial": "s",
+    "final": "ou",
+    "level": 3
+  },
+  {
+    "s": "san",
+    "initial": "s",
+    "final": "an",
+    "level": 3
+  },
+  {
+    "s": "sen",
+    "initial": "s",
+    "final": "en",
+    "level": 3
+  },
+  {
+    "s": "sang",
+    "initial": "s",
+    "final": "ang",
+    "level": 3
+  },
+  {
+    "s": "seng",
+    "initial": "s",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "song",
+    "initial": "s",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "su",
+    "initial": "s",
+    "final": "u",
+    "level": 2
+  },
+  {
+    "s": "suo",
+    "initial": "s",
+    "final": "uo",
+    "level": 4
+  },
+  {
+    "s": "sui",
+    "initial": "s",
+    "final": "ui",
+    "level": 4
+  },
+  {
+    "s": "suan",
+    "initial": "s",
+    "final": "uan",
+    "level": 4
+  },
+  {
+    "s": "sun",
+    "initial": "s",
+    "final": "un",
+    "level": 4
+  },
+  {
+    "s": "ya",
+    "initial": "y",
+    "final": "a",
+    "level": 2,
+    "tones": [
+      "鸭",
+      "牙",
+      "雅",
+      "亚"
+    ]
+  },
+  {
+    "s": "yo",
+    "initial": "y",
+    "final": "o",
+    "level": 2
+  },
+  {
+    "s": "ye",
+    "initial": "y",
+    "final": "e",
+    "level": 4,
+    "tones": [
+      "椰",
+      "爷",
+      "也",
+      "夜"
+    ]
+  },
+  {
+    "s": "yi",
+    "initial": "y",
+    "final": "i",
+    "level": 4
+  },
+  {
+    "s": "yao",
+    "initial": "y",
+    "final": "ao",
+    "level": 3,
+    "tones": [
+      "腰",
+      "摇",
+      "咬",
+      "药"
+    ]
+  },
+  {
+    "s": "you",
+    "initial": "y",
+    "final": "ou",
+    "level": 3,
+    "tones": [
+      "优",
+      "油",
+      "有",
+      "又"
+    ]
+  },
+  {
+    "s": "yan",
+    "initial": "y",
+    "final": "an",
+    "level": 3,
+    "tones": [
+      "烟",
+      "严",
+      "眼",
+      "验"
+    ]
+  },
+  {
+    "s": "yin",
+    "initial": "y",
+    "final": "in",
+    "level": 4,
+    "tones": [
+      "因",
+      "银",
+      "引",
+      "印"
+    ]
+  },
+  {
+    "s": "yang",
+    "initial": "y",
+    "final": "ang",
+    "level": 3,
+    "tones": [
+      "央",
+      "羊",
+      "养",
+      "样"
+    ]
+  },
+  {
+    "s": "ying",
+    "initial": "y",
+    "final": "ing",
+    "level": 4,
+    "tones": [
+      "英",
+      "迎",
+      "影",
+      "硬"
+    ]
+  },
+  {
+    "s": "yong",
+    "initial": "y",
+    "final": "ong",
+    "level": 3
+  },
+  {
+    "s": "yu",
+    "initial": "y",
+    "final": "u",
+    "level": 4,
+    "tones": [
+      "淤",
+      "鱼",
+      "雨",
+      "玉"
+    ]
+  },
+  {
+    "s": "yue",
+    "initial": "y",
+    "final": "üe",
+    "level": 4
+  },
+  {
+    "s": "yuan",
+    "initial": "y",
+    "final": "üan",
+    "level": 4,
+    "tones": [
+      "冤",
+      "元",
+      "远",
+      "院"
+    ]
+  },
+  {
+    "s": "yun",
+    "initial": "y",
+    "final": "ün",
+    "level": 4,
+    "tones": [
+      "晕",
+      "云",
+      "允",
+      "运"
+    ]
+  },
+  {
+    "s": "wa",
+    "initial": "w",
+    "final": "a",
+    "level": 2,
+    "tones": [
+      "挖",
+      "娃",
+      "瓦",
+      "袜"
+    ]
+  },
+  {
+    "s": "wo",
+    "initial": "w",
+    "final": "o",
+    "level": 2
+  },
+  {
+    "s": "wai",
+    "initial": "w",
+    "final": "ai",
+    "level": 3
+  },
+  {
+    "s": "wei",
+    "initial": "w",
+    "final": "ei",
+    "level": 3,
+    "tones": [
+      "威",
+      "围",
+      "尾",
+      "胃"
+    ]
+  },
+  {
+    "s": "wan",
+    "initial": "w",
+    "final": "an",
+    "level": 3,
+    "tones": [
+      "弯",
+      "完",
+      "碗",
+      "万"
+    ]
+  },
+  {
+    "s": "wen",
+    "initial": "w",
+    "final": "en",
+    "level": 3,
+    "tones": [
+      "温",
+      "文",
+      "稳",
+      "问"
+    ]
+  },
+  {
+    "s": "wang",
+    "initial": "w",
+    "final": "ang",
+    "level": 3,
+    "tones": [
+      "汪",
+      "王",
+      "网",
+      "忘"
+    ]
+  },
+  {
+    "s": "weng",
+    "initial": "w",
+    "final": "eng",
+    "level": 3
+  },
+  {
+    "s": "wu",
+    "initial": "w",
+    "final": "u",
+    "level": 4,
+    "tones": [
+      "屋",
+      "无",
+      "五",
+      "物"
+    ]
+  }
+]
